@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,20 +9,20 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-11-28",
+  "dataUpdatedAt": "2026-11-29",
   "lastResearchAt": "2026-11-28",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-11-28T08:09:37.590Z",
-    "completedAt": "2026-11-28T08:11:07.392Z",
-    "lastSuccessfulAt": "2026-11-28T08:11:07.392Z",
-    "fetchedSources": 46,
-    "failedSources": 70,
-    "changedSources": 1,
+    "checkedAt": "2026-11-29T00:28:16.901Z",
+    "completedAt": "2026-11-29T00:29:52.751Z",
+    "lastSuccessfulAt": "2026-11-29T00:29:52.751Z",
+    "fetchedSources": 50,
+    "failedSources": 66,
+    "changedSources": 2,
     "pendingLeads": 23,
     "lastResearchAt": "2026-11-28",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
-    "rejectedInbox": 0
+    "rejectedInbox": 1
   },
   "sources": [
     {
@@ -845,6 +845,13 @@
   ],
   "recentUpdates": [
     {
+      "date": "2026-11-29",
+      "type": "云端检查",
+      "title": "云端每日检查：50项来源可读，66项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
       "date": "2026-11-28",
       "type": "云端检查",
       "title": "云端每日检查：46项来源可读，70项待重试",
@@ -911,16 +918,16 @@
       "type": "high-value-new",
       "title": "新增杭州云尖信息2027届财务专员待核岗位",
       "detail": "官方校园招聘页显示岗位位于杭州萧山，职责覆盖核算、成本、资金、税务、预算和经营分析；要求本科及以上、会计/财管/审计/税务/财政/金融相关专业、英语四级及以上。因未明确会计专硕125300且未见截止日期，新增为watch/需咨询，不作为已确认可投。"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "云端检查",
-      "title": "云端每日检查：47项来源可读，68项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
     }
   ],
-  "rejectedInbox": [],
+  "rejectedInbox": [
+    {
+      "file": "research-2026-11-29-deadline-check-a1.json",
+      "sha256": "d058e39a9eea8eac55e241758f82ac46896c1f442a1ca98e8a8d0f02211c5e06",
+      "date": "2026-11-29",
+      "error": "Invalid official source"
+    }
+  ],
   "jobIndex": [
     {
       "id": "live-bull-cixi-finance-2027",
