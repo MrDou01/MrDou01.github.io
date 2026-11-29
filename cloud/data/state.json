@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "de7579976ede03132dfad07b35f2e282959890dd2839a9c42fd3cfb7f9047516",
+      "sha256": "a538de8849046b0558a859205a2ba79333dd26fffa1c48c9c5f24c446cb2ed3f",
       "lastFetchedAt": "2026-11-29",
       "name": "致同2027校园招聘"
     },
@@ -657,6 +657,12 @@
       "sha256": "bada7d0c39821894cbe50d03aa365af3e5a4e1055c42333b9700e7649434b22c",
       "date": "2026-11-28",
       "acceptedAt": "2026-11-28T00:34:04.990Z"
+    },
+    "research-2026-11-29-deadline-check-a2": {
+      "file": "research-2026-11-29-deadline-check-a2.json",
+      "sha256": "7e34dd7aa15973f8bd7f6cb90298cf43146fee77f6ccefb16f1d785c578dc9b5",
+      "date": "2026-11-29",
+      "acceptedAt": "2026-11-29T00:31:24.108Z"
     }
   },
   "rejected": {
@@ -668,5 +674,5 @@
     }
   },
   "nbFacts": {},
-  "lastResearchAt": "2026-11-28"
+  "lastResearchAt": "2026-11-29"
 }
