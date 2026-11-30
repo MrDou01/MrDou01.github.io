@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "0987886efe8124c356e05d283aa73fd1036f50ff7dc88185ef3712f6e70419bc",
+      "sha256": "d4358b143b26ace669d19a09818ffb1b31d0e0134de4ec028dff7d3c25528eff",
       "lastFetchedAt": "2026-11-30",
       "name": "致同2027校园招聘"
     },
@@ -27,8 +27,8 @@
       "name": "国家能源集团2027统招公告"
     },
     "https://www.chinatax.gov.cn/": {
-      "sha256": "bff68b031178c2e92c4bbcd15ec7f05551521ac8a4518f69cd2c70b0253cc24f",
-      "lastFetchedAt": "2026-11-29",
+      "sha256": "616b0fab5e92b6d42e61efab595000ab2f1dd7b9c4a2f747d8b22ebe97d344c6",
+      "lastFetchedAt": "2026-11-30",
       "name": "国家税务总局"
     },
     "https://recruit.zibchina.com/campus.html": {
@@ -148,7 +148,7 @@
     },
     "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html": {
       "sha256": "72e0d0be9f055c10595b621d8d6798a90ff7de1a2fccd813470b1e7b266e08b2",
-      "lastFetchedAt": "2026-11-29",
+      "lastFetchedAt": "2026-11-30",
       "name": "绍兴银行 管培生（5人）"
     },
     "https://career.cmbchina.com/api/campusRecruitmentWebsite/job/getDetail?publishId=D9F73A27-9DA9-4F6E-BC96-BB40824DAE51": {
@@ -288,7 +288,7 @@
     },
     "https://job1.ccb.com/cn/job/plan_index.html?planType=XY": {
       "sha256": "2e51d61dedc7e972cf468513e8d2154b38c10baaec3feea331f1ca08fed0deaa",
-      "lastFetchedAt": "2026-11-29",
+      "lastFetchedAt": "2026-11-30",
       "name": "中国建设银行2027校园招聘"
     }
   },
