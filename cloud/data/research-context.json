@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,18 +9,18 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-11-30",
-  "lastResearchAt": "2026-11-30",
+  "dataUpdatedAt": "2026-12-01",
+  "lastResearchAt": "2026-12-01",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-11-30T08:45:39.246Z",
-    "completedAt": "2026-11-30T08:47:02.224Z",
-    "lastSuccessfulAt": "2026-11-30T08:47:02.224Z",
-    "fetchedSources": 48,
-    "failedSources": 68,
-    "changedSources": 2,
+    "checkedAt": "2026-12-01T00:27:54.157Z",
+    "completedAt": "2026-12-01T00:29:31.004Z",
+    "lastSuccessfulAt": "2026-12-01T00:29:31.004Z",
+    "fetchedSources": 49,
+    "failedSources": 66,
+    "changedSources": 3,
     "pendingLeads": 22,
-    "lastResearchAt": "2026-11-30",
+    "lastResearchAt": "2026-12-01",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
     "rejectedInbox": 1
   },
@@ -554,66 +554,6 @@
   ],
   "upcomingDeadlines": [
     {
-      "id": "live-nbcb-hq-trainee-2027",
-      "employer": "宁波银行总行",
-      "role": "总行培训生（公司金融／财富管理／量化风控）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
-      "id": "live-ncbank-nb-finance-trainee-2027",
-      "employer": "宁波通商银行",
-      "role": "金融培训生",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://www.ncbank.cn/ncbank/jrts/rczp/xyzp/index.shtml",
-      "checkedAt": "2026-11-09",
-      "match": "高匹配"
-    },
-    {
-      "id": "live-nbcb-ningbo-trainee-2027",
-      "employer": "宁波银行",
-      "role": "宁波地区培训生",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
-      "id": "live-nbcb-ningbo-ops-2027",
-      "employer": "宁波银行",
-      "role": "宁波地区运营培训生",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
-      "id": "live-nycfc-hq-trainee-2027",
-      "employer": "宁银消金",
-      "role": "总部培训生（含综合管理方向，15人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-11",
-      "match": "需咨询"
-    },
-    {
-      "id": "live-nywm-trainee-2027",
-      "employer": "宁银理财",
-      "role": "定向生（资产管理方向，20人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
       "id": "live-cmb-winter-dz-2027-1-1-2027",
       "employer": "招商银行杭州分行",
       "role": "定向培养生（冬季校招）",
@@ -650,26 +590,6 @@
       "deadline": "2026-12-07",
       "deadlineTime": "10:18:55",
       "source": "https://www.iguopin.com/job/detail?id=217446702968210710",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "live-nbcb-2041-2027",
-      "employer": "宁波银行宁波地区",
-      "role": "宁波地区综合柜员",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "live-sxccb-trainee-2027",
-      "employer": "绍兴银行",
-      "role": "管培生（5人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
       "checkedAt": "2026-11-09",
       "match": "需咨询"
     },
@@ -712,36 +632,6 @@
       "source": "https://career.cmbchina.com/positionDetail/school?publishId=D5513C9D-D6B0-4BCA-AE7B-9908B07E6A7E",
       "checkedAt": "2026-11-09",
       "match": "需咨询"
-    },
-    {
-      "id": "live-sxccb-shaoxing-service-2027",
-      "employer": "绍兴银行绍兴市区支行",
-      "role": "客服经理（7人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
-      "id": "live-sxccb-shangyu-service-2027",
-      "employer": "绍兴银行上虞支行",
-      "role": "客服经理（1人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
-    },
-    {
-      "id": "live-sxccb-jiaxing-service-2027",
-      "employer": "绍兴银行嘉兴分行",
-      "role": "客服经理（4人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "checkedAt": "2026-11-09",
-      "match": "专业不限"
     },
     {
       "id": "live-cmb-winter-dz-2027-1-3-2027",
@@ -812,39 +702,40 @@
       "source": "https://career.cmbchina.com/positionDetail/school?publishId=DDBBDDFD-E76E-4659-9C90-3AB74C679D42",
       "checkedAt": "2026-11-09",
       "match": "需咨询"
-    },
-    {
-      "id": "watch-nbcb-5450-2027",
-      "employer": "宁波银行杭州分行",
-      "role": "杭州分行运营培训生",
-      "deadline": "2026-11-30",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "live-sxccb-shaoxing-marketing-2027",
-      "employer": "绍兴银行绍兴市区支行",
-      "role": "客户经理（3人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "live-sxccb-shangyu-marketing-2027",
-      "employer": "绍兴银行上虞支行",
-      "role": "客户经理（2人）",
-      "deadline": "2026-11-30",
-      "deadlineTime": "17:00:00",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
     }
   ],
   "recentUpdates": [
+    {
+      "date": "2026-12-01",
+      "type": "云端检查",
+      "title": "云端每日检查：49项来源可读，66项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，14条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
+      "date": "2026-12-01",
+      "type": "search",
+      "title": "12月1日目标地区财会岗位定向检索",
+      "detail": "围绕宁波全域及舟山、绍兴、杭州、台州、嘉兴，检索政府、国企、银行、保险和事务所的财务、会计、审计、资金、风控类2027届公告。检索结果主要为历史截止、转载、外地岗位或既有招聘，未在缺少同一官方岗位原文时新增或激活岗位。"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "limited-source",
+      "title": "未据仍可打开的旧公告恢复已截止岗位",
+      "detail": "宁波通商银行和绍兴银行旧公告正文今天仍可打开，但正文截止日期已过；页面可读不等于延期或重新开放。宁波银行入口和宁波金投招聘深层页仍未返回可独立引用的同ID正文，未据空页或旧申请入口推断状态。"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "near-deadline",
+      "title": "招商银行2027冬季校招距12月4日截止3天",
+      "detail": "招商银行官方2027校园招聘冬季场公告仍明确投递至2026年12月4日23:59（北京时间）。雷达内杭州分行运营支持、定向培养、市场营销，以及绍兴、嘉兴、舟山综合培养生等专业不限岗位应优先投递；研究生通常要求英语六级425分或雅思6分/托福80分等同水平。宁波、县域和台州分行岗位仍按既有记录保留需咨询。"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "deadline-closed",
+      "title": "11月30日截止岗位进入历史状态",
+      "detail": "12月1日实读宁波通商银行和绍兴银行官方招聘页，页面仍分别写“简历投递截至11月30日”和“报名截止时间：2026年11月30日17时”，未见延期或恢复通知。宁波通商银行金融培训生、绍兴银行客服经理/客户经理/管培生及雷达中其他已知11月30日截止岗位按既有精确期限由云端规则转为已截止；未刷新完整资格checkedAt。"
+    },
     {
       "date": "2026-11-30",
       "type": "云端检查",
@@ -888,37 +779,6 @@
       "title": "云端每日检查：49项来源可读，67项待重试",
       "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
-    },
-    {
-      "date": "2026-11-29",
-      "type": "search",
-      "title": "周末新增公告定向检索",
-      "detail": "11月29日围绕宁波、杭州、绍兴、嘉兴、舟山、台州的政府及国企、银行官方来源，定向检索财务、会计、审计和2027届校园招聘。检索到的部分内容为转载、历史截止或仅实习线索，未在未读到合格官方岗位原文时新增或激活岗位。"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "limited",
-      "title": "宁波金投招聘线索仍未完成官方正文核验",
-      "detail": "11月29日再次打开宁波金投官方招聘深层链接，当前可读取内容仍仅为集团首页、联系方式和导航，未返回岗位正文；未据此推断财务/内审岗位延期、关闭、录用结果或重新开放。"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "check",
-      "title": "绍兴银行2027届校招临近截止复核",
-      "detail": "11月29日实读绍兴银行官方公告：绍兴市区、上虞、嘉兴客服经理岗位仍明确专业不限、2027届应届毕业生且初次就业；报名截止仍为2026年11月30日17时。管培生和客户经理专业条件未明确包含会计专硕125300，继续按需咨询处理。"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "check",
-      "title": "宁波通商银行2027届秋招临近截止复核",
-      "detail": "11月29日实读宁波通商银行官方校园招聘页：金融培训生面向境内外高校本科及以上2027届应届毕业生，宁波等地可报，专业不限；官方流程仍写“简历投递（截至11月30日）”。未见延期说明。"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "云端检查",
-      "title": "云端每日检查：46项来源可读，70项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
     }
   ],
   "rejectedInbox": [
@@ -937,14 +797,6 @@
       "source": "https://gongniu.zhiye.com/campus/detail?jobAdId=8e974282-4306-427d-82eb-309ab9463f6d",
       "stage": "active",
       "checkedAt": "2026-11-02"
-    },
-    {
-      "id": "live-nbcb-hq-trainee-2027",
-      "employer": "宁波银行总行",
-      "role": "总行培训生（公司金融／财富管理／量化风控）",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
     },
     {
       "id": "live-deli-nb-finance-trainee-2027",
@@ -966,30 +818,6 @@
       "role": "会计助理（5人）",
       "source": "https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=aae4df3279fe4303a3c2790ff7b74088",
       "stage": "active"
-    },
-    {
-      "id": "live-ncbank-nb-finance-trainee-2027",
-      "employer": "宁波通商银行",
-      "role": "金融培训生",
-      "source": "https://www.ncbank.cn/ncbank/jrts/rczp/xyzp/index.shtml",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-nbcb-ningbo-trainee-2027",
-      "employer": "宁波银行",
-      "role": "宁波地区培训生",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-nbcb-ningbo-ops-2027",
-      "employer": "宁波银行",
-      "role": "宁波地区运营培训生",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
     },
     {
       "id": "live-shanshan-commercial-nb-finance-trainee-2027",
@@ -1045,27 +873,11 @@
       "checkedAt": "2026-10-18"
     },
     {
-      "id": "live-nycfc-hq-trainee-2027",
-      "employer": "宁银消金",
-      "role": "总部培训生（含综合管理方向，15人）",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-11-11"
-    },
-    {
       "id": "live-geely-nb-project-finance-bp-2027",
       "employer": "吉利汽车集团",
       "role": "项目财务BP岗",
       "source": "https://campus.geely.com/campus-recruitment/geely/78436/#/job/d87576d2-5d8f-4fdc-86a5-027b61ede5ee",
       "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-nywm-trainee-2027",
-      "employer": "宁银理财",
-      "role": "定向生（资产管理方向，20人）",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
       "checkedAt": "2026-11-09"
     },
     {
@@ -1314,14 +1126,6 @@
       "checkedAt": "2026-11-09"
     },
     {
-      "id": "live-nbcb-2041-2027",
-      "employer": "宁波银行宁波地区",
-      "role": "宁波地区综合柜员",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "live-nbcb-yuyao-central-corporate-b8587a965e164ca78d914133e9d3fd4f-2027",
       "employer": "宁波银行余姚中心区支行",
       "role": "公司银行客户经理（公司业务一部，2人）",
@@ -1351,14 +1155,6 @@
       "role": "结算部货代结算费收专员（2027届秋招，岗位线索待核）",
       "source": "https://sinotrans.zhiye.com/",
       "stage": "watch"
-    },
-    {
-      "id": "live-sxccb-trainee-2027",
-      "employer": "绍兴银行",
-      "role": "管培生（5人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
     },
     {
       "id": "watch-pccpa-hangzhou-audit-2027",
@@ -1431,14 +1227,6 @@
       "checkedAt": "2026-11-28"
     },
     {
-      "id": "live-sxccb-shaoxing-service-2027",
-      "employer": "绍兴银行绍兴市区支行",
-      "role": "客服经理（7人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "watch-wzgroup-international-business-finance-2027",
       "employer": "物产中大国际贸易集团有限公司",
       "role": "27届校招-业财资金岗（4人）",
@@ -1462,14 +1250,6 @@
       "checkedAt": "2026-11-09"
     },
     {
-      "id": "live-sxccb-shangyu-service-2027",
-      "employer": "绍兴银行上虞支行",
-      "role": "客服经理（1人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "watch-pccpa-hangzhou-cashier-2027",
       "employer": "天健会计师事务所杭州总所",
       "role": "出纳（2027校招，2人）",
@@ -1484,14 +1264,6 @@
       "source": "https://zhaopin.pccpa.cn/hr/recruit/school",
       "stage": "watch",
       "checkedAt": "2026-10-13"
-    },
-    {
-      "id": "live-sxccb-jiaxing-service-2027",
-      "employer": "绍兴银行嘉兴分行",
-      "role": "客服经理（4人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
     },
     {
       "id": "live-geely-hz-financial-accounting-2027",
@@ -1573,35 +1345,11 @@
       "checkedAt": "2026-11-09"
     },
     {
-      "id": "watch-nbcb-5450-2027",
-      "employer": "宁波银行杭州分行",
-      "role": "杭州分行运营培训生",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "watch-nbcb-7483-2027",
       "employer": "宁波银行嘉兴分行",
       "role": "综合柜员",
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
       "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-sxccb-shaoxing-marketing-2027",
-      "employer": "绍兴银行绍兴市区支行",
-      "role": "客户经理（3人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-sxccb-shangyu-marketing-2027",
-      "employer": "绍兴银行上虞支行",
-      "role": "客户经理（2人）",
-      "source": "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html",
-      "stage": "active",
       "checkedAt": "2026-11-09"
     },
     {
