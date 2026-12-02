@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "23855d2dd6f87cad270dfe0714b97a212b4d513500465ac21bcde0e5d4c41979",
+      "sha256": "3e0a56c595e95314b53aedd1fea57537fd745501335d669058d6952f0690953a",
       "lastFetchedAt": "2026-12-02",
       "name": "致同2027校园招聘"
     },
@@ -33,7 +33,7 @@
     },
     "https://recruit.zibchina.com/campus.html": {
       "sha256": "2ceed81f6d0a9c8dffce30e6fb22041021838d19720877e9e85f0eca29955546",
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "name": "浙江国贸校园招聘"
     },
     "https://chinalife.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=6b90390f-31c7-47fd-832b-cc643617dbb5&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22ClassificationOne%22%2C%22ClassificationTwo%22%2C%22Classification3%22%2C%22Classification4%22%2C%22Classification5%22%2C%22Classification6%22%2C%22DetailAddress%22%5D": {
@@ -83,7 +83,7 @@
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105199012068036610": {
       "sha256": "088f9a9f636d4ee764f5d6eda13b97fa43c5b03db5c6f74c17a8fd57453a84ba",
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "name": "浙江省国际贸易集团供应链有限公司 管培生（财务方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2109533088640974850": {
@@ -288,7 +288,7 @@
     },
     "https://job1.ccb.com/cn/job/plan_index.html?planType=XY": {
       "sha256": "2e51d61dedc7e972cf468513e8d2154b38c10baaec3feea331f1ca08fed0deaa",
-      "lastFetchedAt": "2026-12-01",
+      "lastFetchedAt": "2026-12-02",
       "name": "中国建设银行2027校园招聘"
     }
   },
@@ -676,6 +676,12 @@
       "sha256": "1b4a0bfc62a38a046b384893c4c799fda7eae4cb129c259e85453d8ed39a7438",
       "date": "2026-12-01",
       "acceptedAt": "2026-12-01T00:27:54.157Z"
+    },
+    "research-2026-12-02-sdic-cmb-zjjt-d2": {
+      "file": "research-2026-12-02-sdic-cmb-zjjt-d2.json",
+      "sha256": "7f035ec874d977e33d4a6b9653b8fb7c2ca5665f767d705deb0578611a761107",
+      "date": "2026-12-02",
+      "acceptedAt": "2026-12-02T00:37:40.052Z"
     }
   },
   "rejected": {
@@ -693,5 +699,5 @@
     }
   },
   "nbFacts": {},
-  "lastResearchAt": "2026-12-01"
+  "lastResearchAt": "2026-12-02"
 }
