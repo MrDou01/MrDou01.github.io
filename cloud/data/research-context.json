@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,16 +9,16 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-12-02",
+  "dataUpdatedAt": "2026-12-03",
   "lastResearchAt": "2026-12-02",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-02T00:37:40.052Z",
-    "completedAt": "2026-12-02T00:39:21.400Z",
-    "lastSuccessfulAt": "2026-12-02T00:39:21.400Z",
+    "checkedAt": "2026-12-02T21:46:32.168Z",
+    "completedAt": "2026-12-02T21:48:08.331Z",
+    "lastSuccessfulAt": "2026-12-02T21:48:08.331Z",
     "fetchedSources": 48,
     "failedSources": 67,
-    "changedSources": 1,
+    "changedSources": 2,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-02",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
@@ -554,6 +554,16 @@
   ],
   "upcomingDeadlines": [
     {
+      "id": "watch-nbkaitou-economic-trainee-2027-20261106",
+      "employer": "宁波开发投资集团有限公司",
+      "role": "管理培训生岗位六（经济类，4人）",
+      "deadline": "2026-12-10",
+      "deadlineTime": "16:00",
+      "source": "https://gzw.ningbo.gov.cn/col/col1229116730/art/2026/art_99fb8ddc004b437094eb509bd5633f4c.html",
+      "checkedAt": "2026-11-09",
+      "match": "需咨询"
+    },
+    {
       "id": "live-cmb-winter-dz-2027-1-1-2027",
       "employer": "招商银行杭州分行",
       "role": "定向培养生（冬季校招）",
@@ -706,6 +716,13 @@
   ],
   "recentUpdates": [
     {
+      "date": "2026-12-03",
+      "type": "云端检查",
+      "title": "云端每日检查：48项来源可读，67项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
       "date": "2026-12-02",
       "type": "云端检查",
       "title": "云端每日检查：48项来源可读，67项待重试",
@@ -773,12 +790,6 @@
       "title": "云端每日检查：48项来源可读，68项待重试",
       "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
-    },
-    {
-      "date": "2026-11-30",
-      "type": "search",
-      "title": "11月30日目标地区新公告定向检索",
-      "detail": "围绕宁波、余姚、慈溪、奉化、宁海、象山、前湾及舟山、绍兴、杭州、台州、嘉兴，检索政府、国企、银行和财会审计类2027届公告。发现的北京财务岗、外地岗位及转载不在本雷达目标范围，未新增；未读到目标地区可由完整官方证据支持的新岗位。"
     }
   ],
   "rejectedInbox": [

@@ -6,7 +6,7 @@
     "degree": "会计专业硕士",
     "code": "125300",
     "target": "宁波全域及周边地区",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "cadence": "每日更新"
   },
   "jobs": [
@@ -29950,6 +29950,13 @@
   ],
   "updates": [
     {
+      "date": "2026-12-03",
+      "type": "云端检查",
+      "title": "云端每日检查：48项来源可读，67项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
       "date": "2026-12-02",
       "type": "云端检查",
       "title": "云端每日检查：48项来源可读，67项待重试",
@@ -34561,12 +34568,12 @@
   ],
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-02T00:37:40.052Z",
-    "completedAt": "2026-12-02T00:39:21.400Z",
-    "lastSuccessfulAt": "2026-12-02T00:39:21.400Z",
+    "checkedAt": "2026-12-02T21:46:32.168Z",
+    "completedAt": "2026-12-02T21:48:08.331Z",
+    "lastSuccessfulAt": "2026-12-02T21:48:08.331Z",
     "fetchedSources": 48,
     "failedSources": 67,
-    "changedSources": 1,
+    "changedSources": 2,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-02",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
