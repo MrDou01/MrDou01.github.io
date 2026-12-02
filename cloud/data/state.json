@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "c5da63ba4fc6e36161a3e7b0aaa3f9a4924a28e282bd6daf0f95fc014acc389c",
+      "sha256": "23855d2dd6f87cad270dfe0714b97a212b4d513500465ac21bcde0e5d4c41979",
       "lastFetchedAt": "2026-12-02",
       "name": "致同2027校园招聘"
     },
@@ -27,8 +27,8 @@
       "name": "国家能源集团2027统招公告"
     },
     "https://www.chinatax.gov.cn/": {
-      "sha256": "989651adb47712f949f4ec80fd323465150e5f1f471d4e724752f835842d412f",
-      "lastFetchedAt": "2026-12-01",
+      "sha256": "16df4d6d0ba6b919c8f1b342b4b5577851b4b2bcc677e121593a9dfd13f3295f",
+      "lastFetchedAt": "2026-12-02",
       "name": "国家税务总局"
     },
     "https://recruit.zibchina.com/campus.html": {
@@ -684,6 +684,12 @@
       "sha256": "d058e39a9eea8eac55e241758f82ac46896c1f442a1ca98e8a8d0f02211c5e06",
       "date": "2026-11-29",
       "error": "Invalid official source"
+    },
+    "research-2026-12-02-sdic-cmb-zjjt-d1.json:0520fb82caf44c78da60de070400c2a2970fd2ebbfc912cc11517d501e7423a7": {
+      "file": "research-2026-12-02-sdic-cmb-zjjt-d1.json",
+      "sha256": "0520fb82caf44c78da60de070400c2a2970fd2ebbfc912cc11517d501e7423a7",
+      "date": "2026-12-02",
+      "error": "Job source is not an approved official origin"
     }
   },
   "nbFacts": {},

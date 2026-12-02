@@ -13,16 +13,16 @@
   "lastResearchAt": "2026-12-01",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-01T16:19:25.374Z",
-    "completedAt": "2026-12-01T16:20:57.612Z",
-    "lastSuccessfulAt": "2026-12-01T16:20:57.612Z",
-    "fetchedSources": 45,
-    "failedSources": 70,
-    "changedSources": 1,
+    "checkedAt": "2026-12-02T00:34:28.210Z",
+    "completedAt": "2026-12-02T00:36:08.343Z",
+    "lastSuccessfulAt": "2026-12-02T00:36:08.343Z",
+    "fetchedSources": 42,
+    "failedSources": 73,
+    "changedSources": 2,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-01",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
-    "rejectedInbox": 1
+    "rejectedInbox": 2
   },
   "sources": [
     {
@@ -708,7 +708,7 @@
     {
       "date": "2026-12-02",
       "type": "云端检查",
-      "title": "云端每日检查：45项来源可读，70项待重试",
+      "title": "云端每日检查：42项来源可读，73项待重试",
       "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
     },
@@ -787,6 +787,12 @@
       "sha256": "d058e39a9eea8eac55e241758f82ac46896c1f442a1ca98e8a8d0f02211c5e06",
       "date": "2026-11-29",
       "error": "Invalid official source"
+    },
+    {
+      "file": "research-2026-12-02-sdic-cmb-zjjt-d1.json",
+      "sha256": "0520fb82caf44c78da60de070400c2a2970fd2ebbfc912cc11517d501e7423a7",
+      "date": "2026-12-02",
+      "error": "Job source is not an approved official origin"
     }
   ],
   "jobIndex": [
