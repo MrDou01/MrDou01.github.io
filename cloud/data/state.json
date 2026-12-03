@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "d37c27dc059ce82ab3679296d5073287ded0e2b3e899fcbcab55e6689fe5812a",
+      "sha256": "7be99cbaa73175b8d91b8585a86195afecc07bc4f65244aea30c2a5bad13e85b",
       "lastFetchedAt": "2026-12-03",
       "name": "致同2027校园招聘"
     },
@@ -27,7 +27,7 @@
       "name": "国家能源集团2027统招公告"
     },
     "https://www.chinatax.gov.cn/": {
-      "sha256": "444abe06f3ae2587af4356a664f35dac859431fcf77a21aa61131174615645ff",
+      "sha256": "09c0edbc8bfa177957c377ece37e404b26830285a199040f5aa63f98ad636075",
       "lastFetchedAt": "2026-12-03",
       "name": "国家税务总局"
     },
@@ -682,6 +682,12 @@
       "sha256": "7f035ec874d977e33d4a6b9653b8fb7c2ca5665f767d705deb0578611a761107",
       "date": "2026-12-02",
       "acceptedAt": "2026-12-02T00:37:40.052Z"
+    },
+    "research-2026-12-03-deadline-leads-e1": {
+      "file": "research-2026-12-03-deadline-leads-e1.json",
+      "sha256": "ca2f148daf540574d9b0e67c550e5167ea6a73829b5747c2eba7fcd81e91134d",
+      "date": "2026-12-03",
+      "acceptedAt": "2026-12-03T00:36:50.315Z"
     }
   },
   "rejected": {
@@ -699,5 +705,5 @@
     }
   },
   "nbFacts": {},
-  "lastResearchAt": "2026-12-02"
+  "lastResearchAt": "2026-12-03"
 }
