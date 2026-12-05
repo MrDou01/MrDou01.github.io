@@ -29992,7 +29992,7 @@
     {
       "date": "2026-12-05",
       "type": "云端检查",
-      "title": "云端每日检查：32项来源可读，70项待重试",
+      "title": "云端每日检查：30项来源可读，72项待重试",
       "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
     },
@@ -34712,11 +34712,11 @@
   ],
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-05T00:31:40.252Z",
-    "completedAt": "2026-12-05T00:33:11.167Z",
-    "lastSuccessfulAt": "2026-12-05T00:33:11.167Z",
-    "fetchedSources": 32,
-    "failedSources": 70,
+    "checkedAt": "2026-12-05T00:34:49.023Z",
+    "completedAt": "2026-12-05T00:36:16.180Z",
+    "lastSuccessfulAt": "2026-12-05T00:36:16.180Z",
+    "fetchedSources": 30,
+    "failedSources": 72,
     "changedSources": 1,
     "pendingLeads": 25,
     "lastResearchAt": "2026-12-05",
