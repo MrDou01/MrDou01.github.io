@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,18 +9,18 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-12-04",
-  "lastResearchAt": "2026-12-04",
+  "dataUpdatedAt": "2026-12-05",
+  "lastResearchAt": "2026-12-05",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-04T01:15:50.989Z",
-    "completedAt": "2026-12-04T01:17:26.284Z",
-    "lastSuccessfulAt": "2026-12-04T01:17:26.284Z",
-    "fetchedSources": 49,
-    "failedSources": 66,
-    "changedSources": 1,
-    "pendingLeads": 24,
-    "lastResearchAt": "2026-12-04",
+    "checkedAt": "2026-12-05T00:29:08.095Z",
+    "completedAt": "2026-12-05T00:30:46.178Z",
+    "lastSuccessfulAt": "2026-12-05T00:30:46.178Z",
+    "fetchedSources": 33,
+    "failedSources": 69,
+    "changedSources": 2,
+    "pendingLeads": 25,
+    "lastResearchAt": "2026-12-05",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
     "rejectedInbox": 2
   },
@@ -376,6 +376,15 @@
   ],
   "pendingLeads": [
     {
+      "key": "68b7b75ac55590cc9812062e63f2c66a9849804bfb2ab4f3c1f02888bb8db784",
+      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "title": "云尖信息 2027届财务专员",
+      "jobId": "watch-yunjian-hz-finance-2027",
+      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "firstSeenAt": "2026-12-05",
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+    },
+    {
       "key": "a49665909df1a5a0e649c6bdc3259a076b1411d36588b8a8487f681da20b561a",
       "url": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
       "title": "新华人寿保险股份有限公司浙江分公司 浙江分公司—会计核算岗（J16824）",
@@ -582,36 +591,6 @@
       "match": "需咨询"
     },
     {
-      "id": "live-cmb-winter-dz-2027-1-1-2027",
-      "employer": "招商银行杭州分行",
-      "role": "定向培养生（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D9F73A27-9DA9-4F6E-BC96-BB40824DAE51",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270103-2027",
-      "employer": "招商银行宁波分行",
-      "role": "公司、零售金融方向定向培养生（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=CE718516-C0C8-4BE2-8B31-DBB508301E1E",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270803-2027",
-      "employer": "招商银行宁波分行",
-      "role": "公司、零售金融方向定向培养生（台州分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=96C3AA66-4E60-4F64-AB6C-B6D2B91E3B61",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
       "id": "watch-sdic-jineng-zhoushan-accounting-2027",
       "employer": "国投吉能（舟山）燃气发电有限公司",
       "role": "财务会计岗（学员，1人）",
@@ -630,119 +609,52 @@
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
       "checkedAt": "2026-11-09",
       "match": "专业不限"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-4-2027",
-      "employer": "招商银行杭州分行",
-      "role": "运营支持岗（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=E12ABBA4-214E-4389-AEFE-2849F208E5DB",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270403-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=8518A717-10BF-45B3-8232-8E07CDCD097B",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270503-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（县域支行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=B5870183-65CC-45AC-9388-18CCDDF95384",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20271003-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（台州分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D5513C9D-D6B0-4BCA-AE7B-9908B07E6A7E",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-3-2027",
-      "employer": "招商银行杭州分行",
-      "role": "市场营销岗（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=DAC805B6-D588-4A7B-9CCD-24678927BC80",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-5-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（绍兴分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=6C375AF6-03D0-4518-829F-42397F12088F",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-6-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（嘉兴分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=1DBE40B8-3105-441C-A40D-73B63BFF3532",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-10-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（舟山分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "23:59",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=F998A136-46ED-433A-A1A2-71E9EF60365B",
-      "checkedAt": "2026-11-09",
-      "match": "较高匹配"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270203-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=12C654CD-5DCA-4B98-BB1A-C9BF0593933C",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270303-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（县域支行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D43975EF-450C-4FE4-9C7D-EDA8DE3F66CE",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270903-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（台州分行）（冬季校招）",
-      "deadline": "2026-12-04",
-      "deadlineTime": "",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=DDBBDDFD-E76E-4659-9C90-3AB74C679D42",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
     }
   ],
   "recentUpdates": [
+    {
+      "date": "2026-12-05",
+      "type": "云端检查",
+      "title": "云端每日检查：33项来源可读，69项待重试",
+      "detail": "已保留全部历史岗位与人工状态；1条新增候选，14条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
+      "date": "2026-12-05",
+      "type": "search",
+      "title": "12月5日目标地区新公告定向检索",
+      "detail": "围绕宁波全域及舟山、绍兴、杭州、台州、嘉兴，检索政府国资、港口、轨交、银行、烟草、能源、邮政、保险和事务所的财务会计审计岗位。除宁波舟山港官方新公告外，结果以既有岗位、社会招聘、转载或历史内容为主；访问失败和空页面只保留待核，不据此判断无新增、下线或重开。"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "lead-review",
+      "title": "云尖信息财务专员页面变化未形成关键条件变化",
+      "detail": "复核官方2027届财务专员页面：杭州萧山、若干人，本科及以上，会计/财管/审计/税务/财政/金融相关专业，CET-4及以上，相关实习与初级会计职称等优先。页面仍未明确125300及截止日期，未读到可支持激活或期限修改的新原文，保持watch/需咨询且不刷新checkedAt。"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "lead-review",
+      "title": "新华保险浙江会计核算岗页面变化未形成资格变化",
+      "detail": "复核官方岗位J16824：仍为杭州校园招聘、截止2027年6月30日，任职资格显示本科及以上、法律或金融等专业、金融行业经历优先。页面未明确2027届，也未列会计专硕125300；本次内容变化可能来自模板或参数，不据此激活或刷新checkedAt，保持watch/需咨询。"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "urgent-deadline",
+      "title": "国投吉能舟山财务会计岗后天上午截止",
+      "detail": "国聘岗位页仍显示国投吉能（舟山）燃气发电有限公司财务会计岗（学员）招聘1人，2027年度应届毕业生、全日制本科及以上、财务会计类专业，截止2026年12月7日10:18:55。专业未明确会计专硕125300，继续需咨询；仅作期限观察，不刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "expired-by-deadline",
+      "title": "招商银行浙江冬季校招既有期限已过",
+      "detail": "招商银行官方冬季场公告所列投递期限为2026年12月4日23:59（北京时间），截至12月5日未读到延期或恢复通知。雷达内杭州、绍兴、嘉兴、舟山及宁波/县域/台州相关冬季场岗位应按既有精确期限转为已截止；这属于期限规则处理，不刷新完整资格checkedAt，也不将仍可打开的历史公告写成当前在招。"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "new-official-job",
+      "title": "宁波舟山港股份有限公司新增2027财务金融方向",
+      "detail": "12月5日读取宁波舟山港股份有限公司12月3日官方招聘启事：面向2027年全日制普通高校本科及以上毕业生，财务金融方向招聘若干，专业列财务管理、会计学、审计学、金融学、投资学等相关专业，英语四级425分或相当水平。公告未明确125300、具体分配单位和截止日期，因此新增为watch/需咨询，不激活为已确认适配。"
+    },
     {
       "date": "2026-12-04",
       "type": "云端检查",
@@ -773,50 +685,6 @@
       "type": "urgent-deadline",
       "title": "招商银行浙江冬季校招今晚23:59截止",
       "detail": "12月4日读取招商银行官方2027校园招聘冬季场公告，投递期限仍为2026年12月4日23:59（北京时间），未读到延期或恢复通知。雷达中杭州分行定向培养、运营支持、市场营销，以及绍兴、嘉兴、舟山综合培养生继续列为较高匹配，尚未投递者应在今晚截止前完成；研究生英语六级425分或雅思6分、托福80分等同条件需如实核对。宁波、县域和台州方向继续按既有记录需咨询。本次仅核对期限，不刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "云端检查",
-      "title": "云端每日检查：48项来源可读，67项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
-    },
-    {
-      "date": "2026-12-03",
-      "type": "search",
-      "title": "12月3日目标地区新公告定向检索",
-      "detail": "围绕宁波全域及舟山、绍兴、杭州、台州、嘉兴，检查政府国资、银行、烟草、港口、轨交、能源、邮政等财务会计审计相关公告。除上述转载线索与不符应届条件岗位外，未读到可由同一批准官方岗位原文完整支持的新增目标岗位；访问失败或脚本空页仅保留待核，不据此判断无新增、下线或延期。"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "excluded-lead",
-      "title": "普陀山旅游集团会计岗不按应届岗位纳入",
-      "detail": "检索到舟山市普陀山旅游集团有限公司2026年第二批招聘会计岗线索，转载岗位表写本科及以上、会计或财务管理等相关专业、中级会计师及以上职称、2年以上企事业单位财务工作经验，12月4日17:00截止。因明确要求经验和职称，且无2027届依据，不作为赵小姐应届岗位新增。"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "lead",
-      "title": "物产中大城投宁波2027届管培生仅作转载线索",
-      "detail": "检索到物产中大城投（宁波）控股有限公司2027届管培生转载信息：前台业务岗3人、中后台职能岗2人，硕士及以上，专业写金融、经济、财务、法学等相关专业，国内院校要求2027届，转载称12月15日截止。未取得可对应的完整官方招聘原文，且“财务等相关专业”不能自行认定包含125300，因此不新增、不激活，待核官方来源和中后台工作地点。"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "deadline-check",
-      "title": "国投吉能舟山财务会计岗距截止4天",
-      "detail": "既有国聘岗位详情继续显示国投吉能（舟山）燃气发电有限公司财务会计岗（学员）招聘1人，面向2027年度应届毕业生、全日制本科及以上、财务会计类专业，截止2026年12月7日10:18:55。专业未明确会计专硕125300，保持需咨询；本次只作期限提醒，不刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "near-deadline",
-      "title": "招商银行浙江冬季校招明晚截止",
-      "detail": "12月3日再次读取招商银行官方2027校园招聘冬季场公告，网申截止仍为2026年12月4日23:59（北京时间）。雷达中杭州分行定向培养、运营支持、市场营销，以及绍兴、嘉兴、舟山综合培养生为较高匹配岗位，建议优先完成投递；研究生英语六级425分或雅思6分、托福80分等同要求仍需逐项核对。宁波、县域和台州方向继续按既有记录标记需咨询。本次仅复核期限，不刷新岗位完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "云端检查",
-      "title": "云端每日检查：48项来源可读，67项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
     }
   ],
   "rejectedInbox": [
@@ -1100,14 +968,6 @@
       "checkedAt": "2026-11-02"
     },
     {
-      "id": "live-cmb-winter-dz-2027-1-1-2027",
-      "employer": "招商银行杭州分行",
-      "role": "定向培养生（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D9F73A27-9DA9-4F6E-BC96-BB40824DAE51",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "live-zhcpa-tax",
       "employer": "中汇会计师事务所",
       "role": "税务／咨询／资产评估岗",
@@ -1119,22 +979,6 @@
       "employer": "浙江省交通投资集团财务共享服务中心",
       "role": "数据分析岗（专家室，1人）",
       "source": "https://dhr.cncico.com:18443/postDetail/263842323484499202",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270103-2027",
-      "employer": "招商银行宁波分行",
-      "role": "公司、零售金融方向定向培养生（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=CE718516-C0C8-4BE2-8B31-DBB508301E1E",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270803-2027",
-      "employer": "招商银行宁波分行",
-      "role": "公司、零售金融方向定向培养生（台州分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=96C3AA66-4E60-4F64-AB6C-B6D2B91E3B61",
       "stage": "watch",
       "checkedAt": "2026-11-09"
     },
@@ -1216,43 +1060,11 @@
       "stage": "watch"
     },
     {
-      "id": "live-cmb-winter-dz-2027-1-4-2027",
-      "employer": "招商银行杭州分行",
-      "role": "运营支持岗（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=E12ABBA4-214E-4389-AEFE-2849F208E5DB",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
       "id": "live-picc-nb-trainee-j79021-2027",
       "employer": "中国人民财产保险股份有限公司宁波市分公司",
       "role": "管理培训生（J79021，1人）",
       "source": "https://picc.zhiye.com/campus/detail?jobAdId=01f88eca-62ed-443c-be3a-dc4a3ce50be8",
       "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270403-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=8518A717-10BF-45B3-8232-8E07CDCD097B",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270503-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（县域支行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=B5870183-65CC-45AC-9388-18CCDDF95384",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20271003-2027",
-      "employer": "招商银行宁波分行",
-      "role": "运营支持岗（台州分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D5513C9D-D6B0-4BCA-AE7B-9908B07E6A7E",
-      "stage": "watch",
       "checkedAt": "2026-11-09"
     },
     {
@@ -1329,62 +1141,6 @@
       "employer": "宁波银行余姚支行",
       "role": "客户经理",
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-3-2027",
-      "employer": "招商银行杭州分行",
-      "role": "市场营销岗（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=DAC805B6-D588-4A7B-9CCD-24678927BC80",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-5-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（绍兴分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=6C375AF6-03D0-4518-829F-42397F12088F",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-6-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（嘉兴分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=1DBE40B8-3105-441C-A40D-73B63BFF3532",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "live-cmb-winter-dz-2027-1-10-2027",
-      "employer": "招商银行杭州分行",
-      "role": "综合培养生（舟山分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=F998A136-46ED-433A-A1A2-71E9EF60365B",
-      "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270203-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=12C654CD-5DCA-4B98-BB1A-C9BF0593933C",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270303-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（县域支行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=D43975EF-450C-4FE4-9C7D-EDA8DE3F66CE",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-cmb-winter-nbxz20270903-2027",
-      "employer": "招商银行宁波分行",
-      "role": "市场营销岗（台州分行）（冬季校招）",
-      "source": "https://career.cmbchina.com/positionDetail/school?publishId=DDBBDDFD-E76E-4659-9C90-3AB74C679D42",
       "stage": "watch",
       "checkedAt": "2026-11-09"
     },
@@ -1581,6 +1337,14 @@
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "stage": "watch",
       "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "watch-nbport-finance-2027-20261203",
+      "employer": "宁波舟山港股份有限公司",
+      "role": "财务金融（2027年招聘，若干人）",
+      "source": "https://www.nbport.com.cn/gfww/c/2026-12-03/1054679.html",
+      "stage": "watch",
+      "checkedAt": "2026-12-05"
     }
   ]
 }
