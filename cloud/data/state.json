@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "51f7c9e0033d3e8901bef62da3bb0dce1227ebb6d0e73e8e90bc032f29d8f5ee",
+      "sha256": "1cf790c94820608cd9fb6eaf8295a58f819b88ddf13e14a8727c6f0b77456166",
       "lastFetchedAt": "2026-12-05",
       "name": "致同2027校园招聘"
     },
@@ -33,7 +33,7 @@
     },
     "https://recruit.zibchina.com/campus.html": {
       "sha256": "2ceed81f6d0a9c8dffce30e6fb22041021838d19720877e9e85f0eca29955546",
-      "lastFetchedAt": "2026-12-04",
+      "lastFetchedAt": "2026-12-05",
       "name": "浙江国贸校园招聘"
     },
     "https://chinalife.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=6b90390f-31c7-47fd-832b-cc643617dbb5&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22ClassificationOne%22%2C%22ClassificationTwo%22%2C%22Classification3%22%2C%22Classification4%22%2C%22Classification5%22%2C%22Classification6%22%2C%22DetailAddress%22%5D": {
@@ -143,7 +143,7 @@
     },
     "https://job.10086.cn/": {
       "sha256": "a4224fc037e9e09d8d651caf73e0e52c4029eeaaf1ee8d3c19972822e5628fb8",
-      "lastFetchedAt": "2026-12-04",
+      "lastFetchedAt": "2026-12-05",
       "name": "中国移动通信集团浙江有限公司 宁波／余姚财务管理岗位监控"
     },
     "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html": {
