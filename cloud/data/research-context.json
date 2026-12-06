@@ -13,11 +13,11 @@
   "lastResearchAt": "2026-12-06",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-06T00:31:51.492Z",
-    "completedAt": "2026-12-06T00:33:20.865Z",
-    "lastSuccessfulAt": "2026-12-06T00:33:20.865Z",
-    "fetchedSources": 38,
-    "failedSources": 66,
+    "checkedAt": "2026-12-06T07:53:23.593Z",
+    "completedAt": "2026-12-06T07:54:55.950Z",
+    "lastSuccessfulAt": "2026-12-06T07:54:55.950Z",
+    "fetchedSources": 37,
+    "failedSources": 67,
     "changedSources": 1,
     "pendingLeads": 25,
     "lastResearchAt": "2026-12-06",
@@ -615,8 +615,8 @@
     {
       "date": "2026-12-06",
       "type": "云端检查",
-      "title": "云端每日检查：38项来源可读，66项待重试",
-      "detail": "已保留全部历史岗位与人工状态；2条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "title": "云端每日检查：37项来源可读，67项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
     },
     {
