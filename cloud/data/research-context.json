@@ -13,12 +13,12 @@
   "lastResearchAt": "2026-12-07",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-07T00:28:30.077Z",
-    "completedAt": "2026-12-07T00:30:03.688Z",
-    "lastSuccessfulAt": "2026-12-07T00:30:03.688Z",
-    "fetchedSources": 28,
-    "failedSources": 77,
-    "changedSources": 1,
+    "checkedAt": "2026-12-07T08:39:44.242Z",
+    "completedAt": "2026-12-07T08:41:17.380Z",
+    "lastSuccessfulAt": "2026-12-07T08:41:17.380Z",
+    "fetchedSources": 38,
+    "failedSources": 66,
+    "changedSources": 2,
     "pendingLeads": 25,
     "lastResearchAt": "2026-12-07",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
@@ -591,16 +591,6 @@
       "match": "需咨询"
     },
     {
-      "id": "watch-sdic-jineng-zhoushan-accounting-2027",
-      "employer": "国投吉能（舟山）燃气发电有限公司",
-      "role": "财务会计岗（学员，1人）",
-      "deadline": "2026-12-07",
-      "deadlineTime": "10:18:55",
-      "source": "https://www.iguopin.com/job/detail?id=217446702968210710",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
       "id": "live-maxwealthfl-hq-trainee-2027",
       "employer": "永赢金融租赁有限公司",
       "role": "总部培训生（10人）",
@@ -615,8 +605,8 @@
     {
       "date": "2026-12-07",
       "type": "云端检查",
-      "title": "云端每日检查：28项来源可读，77项待重试",
-      "detail": "已保留全部历史岗位与人工状态；1条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "title": "云端每日检查：38项来源可读，66项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，1条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
     },
     {
@@ -979,14 +969,6 @@
       "employer": "浙江省交通投资集团财务共享服务中心",
       "role": "数据分析岗（专家室，1人）",
       "source": "https://dhr.cncico.com:18443/postDetail/263842323484499202",
-      "stage": "watch",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-sdic-jineng-zhoushan-accounting-2027",
-      "employer": "国投吉能（舟山）燃气发电有限公司",
-      "role": "财务会计岗（学员，1人）",
-      "source": "https://www.iguopin.com/job/detail?id=217446702968210710",
       "stage": "watch",
       "checkedAt": "2026-11-09"
     },

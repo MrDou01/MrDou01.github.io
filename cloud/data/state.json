@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "63443b57c5b52340ad96a0d9071a389f13fe7771e37d29dc52a976c0e1053bc5",
+      "sha256": "3fddea0a7f0a0c95d851238f31e08c6db8477e8f9190f6cb8230c6142a934f62",
       "lastFetchedAt": "2026-12-07",
       "name": "致同2027校园招聘"
     },
@@ -27,7 +27,7 @@
       "name": "国家能源集团2027统招公告"
     },
     "https://www.chinatax.gov.cn/": {
-      "sha256": "9beb54a020ecf86a51d85b1bba9a0f162a3e83281d93b96f25b479aa67cd7a63",
+      "sha256": "2dc57077910183f5fb444ee3750d4c5ce2e977c06a40d02c206cb5b72ebf2bb0",
       "lastFetchedAt": "2026-12-07",
       "name": "国家税务总局"
     },
@@ -83,52 +83,52 @@
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105199012068036610": {
       "sha256": "088f9a9f636d4ee764f5d6eda13b97fa43c5b03db5c6f74c17a8fd57453a84ba",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省国际贸易集团供应链有限公司 管培生（财务方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2109533088640974850": {
       "sha256": "de6e95cfc457c106cb7a5f97c004750fb65b93e5e0659abe7adf769dba1f77b1",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江康恩贝制药股份有限公司 财务管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105206121233448960": {
       "sha256": "867f1af1f512e21c0f3623620302679ffc80a4a87a3ec937c825820a53d239f8",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省国贸资产运营有限公司 管培生（职能方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105206121237643264": {
       "sha256": "0478c3d061e8672aa56732489b42001d2d84f933a566fe19add2b24809caf9c4",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江国贸资源管理有限公司 管培生（业务方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/860321515864985600": {
       "sha256": "cd942abcc97f91c4668b04893d4094c95d4f0df22b6db5fa04b66ee22b2276d1",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江东方控股集团股份有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105263893756612608": {
       "sha256": "205d4d27ec3a5d32c812fa66b65823b2d801f1c4ec14d3b8c81ee994f2dbb814",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙商金汇信托股份有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105187265479770112": {
       "sha256": "9398322da7ef85b2e9fef14e4481db6f0cb4b2fd1ddfede1c66aa2014e0bc5f6",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省浙商资产管理股份有限公司 管培生（项目方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105214546063966208": {
       "sha256": "de4d20f06819624b117d00c5dc781c6be32fa6c03483d542f242704d5fb93dd8",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省医药健康产业集团有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105259902172708864": {
       "sha256": "6faa5554fe2fa987e1cae98d051c756487654a3481af3afa53299be34aa6a145",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省国际贸易集团有限公司 浙江省国际贸易集团有限公司管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105214546063966209": {
       "sha256": "a79327321d05b9eb31c7ca0aec3967a4db17a5cecbd104fb6f07599f18ceca1e",
-      "lastFetchedAt": "2026-12-06",
+      "lastFetchedAt": "2026-12-07",
       "name": "浙江省医药健康产业集团有限公司 投资经理"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=5a556536-25d1-4aa5-add1-ae33d6c49ea4&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
