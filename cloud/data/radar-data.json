@@ -34935,9 +34935,9 @@
   ],
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-08T00:32:17.367Z",
-    "completedAt": "2026-12-08T00:33:52.572Z",
-    "lastSuccessfulAt": "2026-12-08T00:33:52.572Z",
+    "checkedAt": "2026-12-08T11:03:09.606Z",
+    "completedAt": "2026-12-08T11:04:40.744Z",
+    "lastSuccessfulAt": "2026-12-08T11:04:40.744Z",
     "fetchedSources": 38,
     "failedSources": 66,
     "changedSources": 2,
