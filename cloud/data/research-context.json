@@ -13,13 +13,13 @@
   "lastResearchAt": "2026-12-10",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-10T00:34:19.657Z",
-    "completedAt": "2026-12-10T00:36:07.255Z",
-    "lastSuccessfulAt": "2026-12-10T00:36:07.255Z",
-    "fetchedSources": 38,
-    "failedSources": 67,
-    "changedSources": 1,
-    "pendingLeads": 25,
+    "checkedAt": "2026-12-10T14:38:42.046Z",
+    "completedAt": "2026-12-10T14:40:05.721Z",
+    "lastSuccessfulAt": "2026-12-10T14:40:05.721Z",
+    "fetchedSources": 35,
+    "failedSources": 69,
+    "changedSources": 3,
+    "pendingLeads": 27,
     "lastResearchAt": "2026-12-10",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
     "rejectedInbox": 2
@@ -376,6 +376,24 @@
   ],
   "pendingLeads": [
     {
+      "key": "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082",
+      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "title": "云尖信息 2027届财务专员",
+      "jobId": "watch-yunjian-hz-finance-2027",
+      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "firstSeenAt": "2026-12-10",
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+    },
+    {
+      "key": "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52",
+      "url": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+      "title": "浙江恒逸集团有限公司 审计专员-2027届（002753）",
+      "jobId": "watch-hengyi-hz-audit-002753-2027",
+      "source": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+      "firstSeenAt": "2026-12-10",
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+    },
+    {
       "key": "68b7b75ac55590cc9812062e63f2c66a9849804bfb2ab4f3c1f02888bb8db784",
       "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "title": "云尖信息 2027届财务专员",
@@ -581,16 +599,6 @@
   ],
   "upcomingDeadlines": [
     {
-      "id": "watch-nbkaitou-economic-trainee-2027-20261106",
-      "employer": "宁波开发投资集团有限公司",
-      "role": "管理培训生岗位六（经济类，4人）",
-      "deadline": "2026-12-10",
-      "deadlineTime": "16:00",
-      "source": "https://gzw.ningbo.gov.cn/col/col1229116730/art/2026/art_99fb8ddc004b437094eb509bd5633f4c.html",
-      "checkedAt": "2026-11-09",
-      "match": "需咨询"
-    },
-    {
       "id": "live-maxwealthfl-hq-trainee-2027",
       "employer": "永赢金融租赁有限公司",
       "role": "总部培训生（10人）",
@@ -605,8 +613,8 @@
     {
       "date": "2026-12-10",
       "type": "云端检查",
-      "title": "云端每日检查：38项来源可读，67项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "title": "云端每日检查：35项来源可读，69项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，1条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
     },
     {
@@ -878,14 +886,6 @@
       "role": "税务岗（J11536）",
       "source": "https://zhcpa.zhiye.com/campus/detail?jobAdId=51069812-6ea8-484a-bfd4-5f44be09bc0a",
       "stage": "active",
-      "checkedAt": "2026-11-09"
-    },
-    {
-      "id": "watch-nbkaitou-economic-trainee-2027-20261106",
-      "employer": "宁波开发投资集团有限公司",
-      "role": "管理培训生岗位六（经济类，4人）",
-      "source": "https://gzw.ningbo.gov.cn/col/col1229116730/art/2026/art_99fb8ddc004b437094eb509bd5633f4c.html",
-      "stage": "watch",
       "checkedAt": "2026-11-09"
     },
     {

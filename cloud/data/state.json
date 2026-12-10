@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "81568bf1535595a7c829df3349b6bb32bf788d0b713d4585b944352d1e91713c",
+      "sha256": "d4ac7046bbb5988b33aef6d8d93a20168018a8697cf2be5c6fe405423cf7bc57",
       "lastFetchedAt": "2026-12-10",
       "name": "致同2027校园招聘"
     },
@@ -282,7 +282,7 @@
       "name": "新华人寿保险股份有限公司浙江分公司 浙江分公司—会计核算岗（J16824）"
     },
     "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus": {
-      "sha256": "acd30c9e2f998961816bf227f28ee2df13cd0c38d69c42597fb1dc2541073b91",
+      "sha256": "63a35399880a05c996fcf73f79e30b4a434dfc7eb41154380ab15af2ac2e1a73",
       "lastFetchedAt": "2026-12-10",
       "name": "云尖信息 2027届财务专员"
     },
@@ -302,7 +302,7 @@
       "name": "宁波金田铜业（集团）股份有限公司 财务资金（2027届全球校招）"
     },
     "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus": {
-      "sha256": "acd30c9e2f998961816bf227f28ee2df13cd0c38d69c42597fb1dc2541073b91",
+      "sha256": "63a35399880a05c996fcf73f79e30b4a434dfc7eb41154380ab15af2ac2e1a73",
       "lastFetchedAt": "2026-12-10",
       "name": "浙江恒逸集团有限公司 审计专员-2027届（002753）"
     },
@@ -594,6 +594,24 @@
       "jobId": "watch-yunjian-hz-finance-2027",
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "firstSeenAt": "2026-12-05",
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+    },
+    "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082": {
+      "key": "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082",
+      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "title": "云尖信息 2027届财务专员",
+      "jobId": "watch-yunjian-hz-finance-2027",
+      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "firstSeenAt": "2026-12-10",
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+    },
+    "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52": {
+      "key": "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52",
+      "url": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+      "title": "浙江恒逸集团有限公司 审计专员-2027届（002753）",
+      "jobId": "watch-hengyi-hz-audit-002753-2027",
+      "source": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+      "firstSeenAt": "2026-12-10",
       "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
     }
   },
