@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "research-2026-12-11-deadlines-pending-n1",
+  "date": "2026-12-11",
+  "jobs": [],
+  "patches": [
+    {
+      "id": "live-maxwealthfl-hq-trainee-2027",
+      "stage": "active",
+      "priority": 100,
+      "status": "官方校园列表今日仍在列｜12月11日截止｜最终截止时点存在冲突，建议立即提交",
+      "statusCheckedAt": "2026-12-11",
+      "deadlineCheckedAt": "2026-12-11",
+      "action": "如尚未投递，立即进入官方校园招聘系统核对并提交；列表与详情曾分别显示00:00和23:59:59，不能等待到晚间。",
+      "note": "2026年12月11日早间官方校园岗位列表仍显示“永赢金租总部培训生”、10人、截止时间2026-12-11。既有同ID详情为2027届初次就业、硕士及以上、专业不限；列表与详情的截止时点曾冲突，本次只确认日期及仍在列表，不刷新完整资格checkedAt。",
+      "evidence": {
+        "kind": "official",
+        "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+        "observedAt": "2026-12-11",
+        "excerpt": "官方校园招聘页面标注“2027届毕业生”；岗位列表显示：永赢金租总部培训生，永赢金租，人力资源部-公司培训生，10人，岗位详情，截止时间：2026-12-11。",
+        "scope": "deadline"
+      }
+    },
+    {
+      "id": "watch-yunjian-hz-finance-2027",
+      "statusCheckedAt": "2026-12-11",
+      "status": "官方2027届财务专员页面仍可读｜杭州萧山｜CET-4及以上｜125300和截止日期需咨询",
+      "note": "12月11日复核官方岗位正文，仍显示2027届财务专员、杭州萧山、本科及以上，会计/财管/审计/税务/财政/金融相关专业及CET-4以上；页面未列截止日期，也未明确会计专硕125300。此次仅作状态观察，不刷新完整资格checkedAt。",
+      "evidence": {
+        "kind": "official",
+        "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+        "observedAt": "2026-12-11",
+        "excerpt": "2027届-财务专员，杭州市-萧山区，2026-10-29更新，招聘若干人。任职要求：本科及以上，会计/财管/审计/税务/财政/金融相关专业；初级会计职称优先，CPA/CMA/税务师部分科目优先，CET-4及以上。",
+        "scope": "status"
+      }
+    },
+    {
+      "id": "watch-hengyi-hz-audit-002753-2027",
+      "statusCheckedAt": "2026-12-11",
+      "status": "官方审计专员-2027届页面仍可读｜杭州｜125300和截止日期需咨询",
+      "note": "12月11日复核官方岗位正文，仍显示审计专员-2027届（002753）、杭州、本科及以上、财会/审计类相关专业；页面未列截止日期，且未明确会计专硕125300。此次仅作状态观察，不刷新完整资格checkedAt。",
+      "evidence": {
+        "kind": "official",
+        "url": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+        "observedAt": "2026-12-11",
+        "excerpt": "审计专员-2027届(002753)，杭州市，2026-09-30更新，本科及以上。任职要求：本科及以上学历，财会、审计类相关专业；具备良好的数据分析能力、逻辑思维能力、沟通表达能力和经营管理意识。",
+        "scope": "status"
+      }
+    },
+    {
+      "id": "watch-nci-zj-accounting-j16824-2027",
+      "statusCheckedAt": "2026-12-11",
+      "status": "官方校园招聘页面仍可读｜杭州会计核算岗｜未明确2027届且专业口径错位，需咨询",
+      "note": "12月11日官方详情仍显示校园招聘、杭州、截止2027-06-30，本科及以上，任职专业写法律、金融等；岗位名称虽为会计核算岗，但未明确2027届或125300。此次仅作状态观察，不把页面截止日期解释为延期，也不刷新完整资格checkedAt。",
+      "evidence": {
+        "kind": "official",
+        "url": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
+        "observedAt": "2026-12-11",
+        "excerpt": "浙江分公司-会计核算岗(J16824)，招聘类别：校园招聘，工作地点：浙江省-杭州市，截止时间：2027-06-30。任职资格：大学本科及以上学历；法律、金融等专业；有金融相关行业从业经历者优先。",
+        "scope": "status"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "宁波银行2027校园招聘（永赢金融租赁）",
+      "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+      "group": "银行与金融"
+    },
+    {
+      "name": "云尖信息2027届财务专员",
+      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
+      "group": "企业校招"
+    },
+    {
+      "name": "恒逸审计专员-2027届（002753）",
+      "url": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
+      "group": "企业校招"
+    },
+    {
+      "name": "新华保险浙江分公司会计核算岗（J16824）",
+      "url": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
+      "group": "保险"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "type": "今日截止",
+      "title": "永赢金融租赁总部培训生12月11日截止",
+      "detail": "官方校园岗位列表今日早间仍显示该岗位、10人和截止日期2026年12月11日。既有官方列表与详情对具体时点存在00:00/23:59:59冲突，不能据此保证晚间仍可提交；如尚未投递应立即处理。本次仅核对状态和期限，不刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "已截止",
+      "title": "宁波开发投资集团经济类管培生已按精确期限转为截止",
+      "detail": "岗位既有官方期限为2026年12月10日16:00，云端总表已自动转为expired，状态为“已过已核实报名截止时间；未取得官方延期依据”。未发现延期或恢复通知，也未刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "待核复核",
+      "title": "云尖、恒逸及新华保险待核页面完成状态观察",
+      "detail": "云尖2027届财务专员、恒逸审计专员-2027届官方正文仍可读，既有专业与英语条件未见实质变化；均未明确125300或截止日期。新华保险浙江会计核算岗仍为校园招聘，但正文未明确2027届且任职专业仍写法律、金融等，继续保留需咨询。以上仅更新statusCheckedAt，不刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "研究范围",
+      "title": "12月11日官方公开来源检查",
+      "detail": "实际复核宁波银行/永赢金融租赁、云尖信息、恒逸集团、新华保险、宁波舟山港、浙江海港、宁波国资及浙江交投等官方入口，并主动检索目标地区财务、会计、审计、预算、资金、税务和内控岗位。未取得同时满足完整官方原文、明确2027届、目标地区及专业口径且尚未收录的安全新增；转载只作线索，脚本空页或抓取失败未用于推断无新增、截止或重开。"
+    }
+  ],
+  "summary": "2026-12-11按Asia/Shanghai实读官方来源：确认永赢金融租赁总部培训生今日截止且官方列表仍在列，记录宁波开投已按精确期限转为截止，并复核云尖、恒逸、新华保险待核页面；无安全新增岗位。"
+}
