@@ -3,37 +3,37 @@
   "sources": {
     "https://www.psbc.com/cn/gyyc/rczp/xyzp/202609/t20260907_460394.html": {
       "sha256": "b126aab6a23a47de311dec9a96382f22fbcc3885da673c04da7ec318143b831d",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国邮政储蓄银行2027年度校园招聘"
     },
     "https://job.citicbank.com/": {
       "sha256": "ebcf7d9685bee12d9ce944144f50af185dd0d03513cd854ee4be1b2dc586253b",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中信银行人才招聘"
     },
     "https://www.boc.cn/aboutboc/bi4/202609/t20260903_25689311.html": {
       "sha256": "db44a13a7e1a9b7a42e8029ce04755cd7fee2528637b747ff050970dcbf80751",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "d4ac7046bbb5988b33aef6d8d93a20168018a8697cf2be5c6fe405423cf7bc57",
-      "lastFetchedAt": "2026-12-10",
+      "sha256": "91ef4e8f962dd74be49e508fc229f4326a44983660db7b7cf9b01c335045ff93",
+      "lastFetchedAt": "2026-12-11",
       "name": "致同2027校园招聘"
     },
     "https://zhaopin.chnenergy.com.cn/annc/showgg?id=6a152f40-7fe5-460e-ad37-0024acafd8c9": {
       "sha256": "41239099ea0230e6727ade4f5a8f0f8a7a758e0df6d56bbd0337a57d9298509f",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "国家能源集团2027统招公告"
     },
     "https://www.chinatax.gov.cn/": {
-      "sha256": "b2837450112a81862a4e30572d7532311ccb858d1a8f303fb6bd89592f945b92",
-      "lastFetchedAt": "2026-12-09",
+      "sha256": "b3c6c84cbf12e7bf45fc0610dd2afa893a1d6ea51791672378957fce84d415bd",
+      "lastFetchedAt": "2026-12-11",
       "name": "国家税务总局"
     },
     "https://recruit.zibchina.com/campus.html": {
       "sha256": "2ceed81f6d0a9c8dffce30e6fb22041021838d19720877e9e85f0eca29955546",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江国贸校园招聘"
     },
     "https://chinalife.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=6b90390f-31c7-47fd-832b-cc643617dbb5&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22ClassificationOne%22%2C%22ClassificationTwo%22%2C%22Classification3%22%2C%22Classification4%22%2C%22Classification5%22%2C%22Classification6%22%2C%22DetailAddress%22%5D": {
@@ -63,82 +63,82 @@
     },
     "https://ronbay.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=c08b3534-965d-403c-882b-895af0e8a2af&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
       "sha256": "7162f9cf2ede03995670cebdb4bc7ef32828fb69bb024518dde5a56a8fa61600",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波容百新能源科技股份有限公司（容百集团） 财务—资金专员（J12144）"
     },
     "https://zhcpa.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=d5535ab1-8bb9-422f-87af-41a2bc5c43b7&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
       "sha256": "ebe2d10ecf2addc92b224c4cbd970802b44f6b221166eb3cc207b8747b169309",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中汇集团 风险咨询（财务咨询）（J11539）"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=4e442409-7c0d-4ebb-ac04-26c45687be2d&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "42f8e9521fa6e692618b45612e788f09769ba5f2c5e17a35c64b81c561a614f9",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "人保财险宁波分公司 省级机构管理培训生（1人）"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=01f88eca-62ed-443c-be3a-dc4a3ce50be8&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "610c6d628281d84856348fca7bd0c9f678f0bb30f5f36f01211e9ac5e6d5f399",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国人民财产保险股份有限公司宁波市分公司 管理培训生（J79021，1人）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105199012068036610": {
       "sha256": "088f9a9f636d4ee764f5d6eda13b97fa43c5b03db5c6f74c17a8fd57453a84ba",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省国际贸易集团供应链有限公司 管培生（财务方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2109533088640974850": {
       "sha256": "de6e95cfc457c106cb7a5f97c004750fb65b93e5e0659abe7adf769dba1f77b1",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江康恩贝制药股份有限公司 财务管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105206121233448960": {
       "sha256": "867f1af1f512e21c0f3623620302679ffc80a4a87a3ec937c825820a53d239f8",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省国贸资产运营有限公司 管培生（职能方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105206121237643264": {
       "sha256": "0478c3d061e8672aa56732489b42001d2d84f933a566fe19add2b24809caf9c4",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江国贸资源管理有限公司 管培生（业务方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/860321515864985600": {
       "sha256": "cd942abcc97f91c4668b04893d4094c95d4f0df22b6db5fa04b66ee22b2276d1",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江东方控股集团股份有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105263893756612608": {
       "sha256": "205d4d27ec3a5d32c812fa66b65823b2d801f1c4ec14d3b8c81ee994f2dbb814",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙商金汇信托股份有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105187265479770112": {
       "sha256": "9398322da7ef85b2e9fef14e4481db6f0cb4b2fd1ddfede1c66aa2014e0bc5f6",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省浙商资产管理股份有限公司 管培生（项目方向）"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105214546063966208": {
       "sha256": "de4d20f06819624b117d00c5dc781c6be32fa6c03483d542f242704d5fb93dd8",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省医药健康产业集团有限公司 管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105259902172708864": {
       "sha256": "6faa5554fe2fa987e1cae98d051c756487654a3481af3afa53299be34aa6a145",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省国际贸易集团有限公司 浙江省国际贸易集团有限公司管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105214546063966209": {
       "sha256": "a79327321d05b9eb31c7ca0aec3967a4db17a5cecbd104fb6f07599f18ceca1e",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省医药健康产业集团有限公司 投资经理"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=5a556536-25d1-4aa5-add1-ae33d6c49ea4&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "10959a713cdac24f69272ca1c7cd49ef5d27c90ed3115a679497be23588d3f9a",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "人保寿险宁波分公司 培训管理岗（1人）"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=45dfdd5f-bcb0-43be-af77-738de70947d1&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "f7256ed8668fee1247a9a3ed523dd5fc331c8d336097ca0f5f156966e126b198",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "人保寿险宁波分公司 基础管理岗（1人）"
     },
     "https://job.10086.cn/": {
@@ -228,7 +228,7 @@
     },
     "https://gongniu.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=8e974282-4306-427d-82eb-309ab9463f6d&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "d06492344caafa8ddc6eda69763ba538b3cf6998f30d7d0b1bf76662bec91e1e",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "公牛集团股份有限公司 财务管理岗（J23834）"
     },
     "https://chinalife.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=64946a06-48f5-4f4b-884c-ca31d7e786ab&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22ClassificationOne%22%2C%22ClassificationTwo%22%2C%22Classification3%22%2C%22Classification4%22%2C%22Classification5%22%2C%22Classification6%22%2C%22DetailAddress%22%5D": {
@@ -238,27 +238,27 @@
     },
     "https://www.ujob360.com/article/178876297149375893": {
       "sha256": "9c3bb474fd37f030693e5ebf932210780e2e1b25f0702b8c36e83b1e8a11d23e",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波江丰电子材料股份有限公司 财务岗"
     },
     "https://picc.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=e5104210-5314-4002-8489-806bfc13da7b&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "2ad1b4347a434abcb78ea517756ae3bed987a8ac7e1f28fdd0b0620ecfc55dad",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国人民财产保险股份有限公司宁波市分公司 综合岗（J79022，1人）"
     },
     "https://zhcpa.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=51069812-6ea8-484a-bfd4-5f44be09bc0a&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
       "sha256": "c5cb8ba8e8c7fe2be38fee656a91be24145c9c210414d22863906a13d7d4e744",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中汇集团 税务岗（J11536）"
     },
     "https://zhcpa.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=d4e9c564-a868-44fb-8be9-255e252c735d&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
       "sha256": "44b39cdc4323043e9b49dd5d580d05a6f11c80f01b63c230319e35464ddeaec2",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中汇集团 会计服务岗（J11557）"
     },
     "https://ronbay.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=28fc722a-5067-48e6-942a-d547ac9c4796&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
       "sha256": "409d0251031503008e696df3efd1af09b68a15e64e7c8f4cfab534e0ab34e2bf",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波容百新能源科技股份有限公司（容百集团） 财务共享专员（J12148）"
     },
     "https://job.nbmetro.com/apply/index.action": {
@@ -268,47 +268,47 @@
     },
     "https://job.nbmetro.com/department/detailInfomore.action?pageNumber=1&zpqd=503": {
       "sha256": "8eaa07905ec904ab27699ef1ba3229a933a47f55eb8f333209d8574b7011ba81",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波市轨道交通集团有限公司 财务会计、预算、成本、资金、审计内控"
     },
     "https://zjseaport.zhiye.com/zpdetail/270982742": {
       "sha256": "4c8af5af24b61b61fa9223cc990ab4b00b76ddc0042a89d3baac4a54d98656ca",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江省海港投资运营集团/宁波舟山港集团 金融投资（2027）及综合管理（2027）方向跟踪"
     },
     "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9": {
       "sha256": "31e5f70db6253f9c00add476eb1072d237b2c644cbd625b493c772b6bc8556ca",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "新华人寿保险股份有限公司浙江分公司 浙江分公司—会计核算岗（J16824）"
     },
     "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus": {
       "sha256": "63a35399880a05c996fcf73f79e30b4a434dfc7eb41154380ab15af2ac2e1a73",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "云尖信息 2027届财务专员"
     },
     "https://job1.ccb.com/cn/job/plan_index.html?planType=XY": {
       "sha256": "2e51d61dedc7e972cf468513e8d2154b38c10baaec3feea331f1ca08fed0deaa",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国建设银行2027校园招聘"
     },
     "https://www.nbport.com.cn/gfww/c/2026-12-03/1054679.html": {
       "sha256": "97e82ad20b1d6d733f44ac0f42e68abcf1dcd356ba33c5e0e0663b6c5dc8a33d",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波舟山港股份有限公司 财务金融（2027年招聘，若干人）"
     },
     "https://ycyg.nbhr.org.cn/JobFairJob/info?guid=d4b0eda4-b4fa-4ffc-9df1-ef999c362246": {
       "sha256": "fdb8be425e1850a1143a7acdda2bea51cc0e203cbb4f19a5bfd4a447d8e6057f",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "宁波金田铜业（集团）股份有限公司 财务资金（2027届全球校招）"
     },
     "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus": {
       "sha256": "63a35399880a05c996fcf73f79e30b4a434dfc7eb41154380ab15af2ac2e1a73",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "浙江恒逸集团有限公司 审计专员-2027届（002753）"
     },
     "https://sinotrans.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=c4bd4e88-e7e1-4058-8820-7fc3502e7999&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%5D": {
       "sha256": "f6eafca119cd2bb3edb92bb4032c8682e924a3fb3d5a6e469f22b702c89e7710",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国外运浙江有限公司（宁波太平岗位） 财务部会计（2027届秋招，J32492）"
     }
   },
@@ -489,7 +489,7 @@
       "source": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&c=-1&p=1%5E9",
       "firstSeenAt": "2026-11-18",
       "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
-      "resolvedAt": "2026-11-28"
+      "resolvedAt": "2026-12-11"
     },
     "55bfcf5e14294095decc30534178647871dab52b8420b0e1c3679ff9e616bf52": {
       "url": "https://www.chinatax.gov.cn/zcfgk/c102439/c5253700/content.html",
@@ -507,7 +507,7 @@
       "source": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
       "firstSeenAt": "2026-11-24",
       "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
-      "resolvedAt": "2026-11-28"
+      "resolvedAt": "2026-12-11"
     },
     "8f95cdfec36c76722b3ae4f3ef3affa1dfb8e46b898103b8237b0555070f0ca2": {
       "key": "8f95cdfec36c76722b3ae4f3ef3affa1dfb8e46b898103b8237b0555070f0ca2",
@@ -517,7 +517,7 @@
       "source": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
       "firstSeenAt": "2026-11-27",
       "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
-      "resolvedAt": "2026-11-28"
+      "resolvedAt": "2026-12-11"
     },
     "264819d345b7243c72394dc0c83000691e5f683a578069df5350999484967b1b": {
       "url": "https://job1.ccb.com/cn/job/index.html",
@@ -567,7 +567,7 @@
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "firstSeenAt": "2026-11-28",
       "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
-      "resolvedAt": "2026-11-30"
+      "resolvedAt": "2026-12-11"
     },
     "a49665909df1a5a0e649c6bdc3259a076b1411d36588b8a8487f681da20b561a": {
       "key": "a49665909df1a5a0e649c6bdc3259a076b1411d36588b8a8487f681da20b561a",
@@ -576,7 +576,8 @@
       "jobId": "watch-nci-zj-accounting-j16824-2027",
       "source": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
       "firstSeenAt": "2026-12-04",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
+      "resolvedAt": "2026-12-11"
     },
     "b0c5243feaa6698a535584984bfebef6c228447007a9ac5b60f68c5e3134003d": {
       "key": "b0c5243feaa6698a535584984bfebef6c228447007a9ac5b60f68c5e3134003d",
@@ -585,7 +586,8 @@
       "jobId": "watch-yunjian-hz-finance-2027",
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "firstSeenAt": "2026-12-04",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
+      "resolvedAt": "2026-12-11"
     },
     "68b7b75ac55590cc9812062e63f2c66a9849804bfb2ab4f3c1f02888bb8db784": {
       "key": "68b7b75ac55590cc9812062e63f2c66a9849804bfb2ab4f3c1f02888bb8db784",
@@ -594,7 +596,8 @@
       "jobId": "watch-yunjian-hz-finance-2027",
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "firstSeenAt": "2026-12-05",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
+      "resolvedAt": "2026-12-11"
     },
     "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082": {
       "key": "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082",
@@ -603,7 +606,8 @@
       "jobId": "watch-yunjian-hz-finance-2027",
       "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
       "firstSeenAt": "2026-12-10",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
+      "resolvedAt": "2026-12-11"
     },
     "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52": {
       "key": "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52",
@@ -612,7 +616,8 @@
       "jobId": "watch-hengyi-hz-audit-002753-2027",
       "source": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
       "firstSeenAt": "2026-12-10",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
+      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板",
+      "resolvedAt": "2026-12-11"
     }
   },
   "processed": {
@@ -801,6 +806,12 @@
       "sha256": "72501f9e3879e93b993179083749499a2eb7234429b0ea1cd271e60bae52f796",
       "date": "2026-12-10",
       "acceptedAt": "2026-12-10T00:34:19.657Z"
+    },
+    "research-2026-12-11-deadlines-pending-n1": {
+      "file": "research-2026-12-11-deadlines-pending-n1.json",
+      "sha256": "e35f3d5b04f1b42a1a84144f62425fc6c2cd1c666dd561e2decad13931dcead5",
+      "date": "2026-12-11",
+      "acceptedAt": "2026-12-11T00:33:03.582Z"
     }
   },
   "rejected": {
@@ -818,5 +829,5 @@
     }
   },
   "nbFacts": {},
-  "lastResearchAt": "2026-12-10"
+  "lastResearchAt": "2026-12-11"
 }

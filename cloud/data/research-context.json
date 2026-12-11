@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,18 +9,18 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-12-10",
-  "lastResearchAt": "2026-12-10",
+  "dataUpdatedAt": "2026-12-11",
+  "lastResearchAt": "2026-12-11",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-10T14:38:42.046Z",
-    "completedAt": "2026-12-10T14:40:05.721Z",
-    "lastSuccessfulAt": "2026-12-10T14:40:05.721Z",
-    "fetchedSources": 35,
-    "failedSources": 69,
-    "changedSources": 3,
-    "pendingLeads": 27,
-    "lastResearchAt": "2026-12-10",
+    "checkedAt": "2026-12-11T00:33:03.582Z",
+    "completedAt": "2026-12-11T00:34:39.383Z",
+    "lastSuccessfulAt": "2026-12-11T00:34:39.383Z",
+    "fetchedSources": 38,
+    "failedSources": 67,
+    "changedSources": 2,
+    "pendingLeads": 22,
+    "lastResearchAt": "2026-12-11",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
     "rejectedInbox": 2
   },
@@ -376,51 +376,6 @@
   ],
   "pendingLeads": [
     {
-      "key": "c4c4e94f5160209ece633b4dd147f17b621ab8ebb8887a9c3a8c456f53a2e082",
-      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "title": "云尖信息 2027届财务专员",
-      "jobId": "watch-yunjian-hz-finance-2027",
-      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "firstSeenAt": "2026-12-10",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
-    },
-    {
-      "key": "09d66b6575d07238b237c4489530c9fe1f94933b88c4f6009a3421ef1cabdb52",
-      "url": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
-      "title": "浙江恒逸集团有限公司 审计专员-2027届（002753）",
-      "jobId": "watch-hengyi-hz-audit-002753-2027",
-      "source": "https://wecruit.hotjob.cn/SU64a3c539bef57c3af71c9dcd/pb/posDetail.html?postId=6abc76a1f0cfabf2b4dcdf9f&postType=campus",
-      "firstSeenAt": "2026-12-10",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
-    },
-    {
-      "key": "68b7b75ac55590cc9812062e63f2c66a9849804bfb2ab4f3c1f02888bb8db784",
-      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "title": "云尖信息 2027届财务专员",
-      "jobId": "watch-yunjian-hz-finance-2027",
-      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "firstSeenAt": "2026-12-05",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
-    },
-    {
-      "key": "a49665909df1a5a0e649c6bdc3259a076b1411d36588b8a8487f681da20b561a",
-      "url": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
-      "title": "新华人寿保险股份有限公司浙江分公司 浙江分公司—会计核算岗（J16824）",
-      "jobId": "watch-nci-zj-accounting-j16824-2027",
-      "source": "https://nci.zhiye.com/zpdetail/621151142?PageIndex=0&p=1%5E9",
-      "firstSeenAt": "2026-12-04",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
-    },
-    {
-      "key": "b0c5243feaa6698a535584984bfebef6c228447007a9ac5b60f68c5e3134003d",
-      "url": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "title": "云尖信息 2027届财务专员",
-      "jobId": "watch-yunjian-hz-finance-2027",
-      "source": "https://wecruit.hotjob.cn/SU6298e4f10dcad45229985fd0/pb/posDetail.html?postId=6aeaf0d3e520070c28cb6257&postType=campus",
-      "firstSeenAt": "2026-12-04",
-      "status": "具体岗位页面内容变化，须复核条件；页面变化也可能来自模板"
-    },
-    {
       "url": "https://job1.ccb.com/cn/job/index.html",
       "title": "招聘首页",
       "key": "264819d345b7243c72394dc0c83000691e5f683a578069df5350999484967b1b",
@@ -606,10 +561,41 @@
       "deadlineTime": "",
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
       "checkedAt": "2026-11-09",
-      "match": "专业不限"
+      "match": "需咨询"
     }
   ],
   "recentUpdates": [
+    {
+      "date": "2026-12-11",
+      "type": "云端检查",
+      "title": "云端每日检查：38项来源可读，67项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
+      "date": "2026-12-11",
+      "type": "研究范围",
+      "title": "12月11日官方公开来源检查",
+      "detail": "实际复核宁波银行/永赢金融租赁、云尖信息、恒逸集团、新华保险、宁波舟山港、浙江海港、宁波国资及浙江交投等官方入口，并主动检索目标地区财务、会计、审计、预算、资金、税务和内控岗位。未取得同时满足完整官方原文、明确2027届、目标地区及专业口径且尚未收录的安全新增；转载只作线索，脚本空页或抓取失败未用于推断无新增、截止或重开。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "待核复核",
+      "title": "云尖、恒逸及新华保险待核页面完成状态观察",
+      "detail": "云尖2027届财务专员、恒逸审计专员-2027届官方正文仍可读，既有专业与英语条件未见实质变化；均未明确125300或截止日期。新华保险浙江会计核算岗仍为校园招聘，但正文未明确2027届且任职专业仍写法律、金融等，继续保留需咨询。以上仅更新statusCheckedAt，不刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "已截止",
+      "title": "宁波开发投资集团经济类管培生已按精确期限转为截止",
+      "detail": "岗位既有官方期限为2026年12月10日16:00，云端总表已自动转为expired，状态为“已过已核实报名截止时间；未取得官方延期依据”。未发现延期或恢复通知，也未刷新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "今日截止",
+      "title": "永赢金融租赁总部培训生12月11日截止",
+      "detail": "官方校园岗位列表今日早间仍显示该岗位、10人和截止日期2026年12月11日。既有官方列表与详情对具体时点存在00:00/23:59:59冲突，不能据此保证晚间仍可提交；如尚未投递应立即处理。本次仅核对状态和期限，不刷新完整资格checkedAt。"
+    },
     {
       "date": "2026-12-10",
       "type": "云端检查",
@@ -653,37 +639,6 @@
       "type": "更正说明",
       "title": "中汇J11535按严格届别规则保留为需咨询观察岗",
       "detail": "前一增量完成了具体岗位和专业条件核验，但规则引擎识别到官方标题“2027秋招”不能替代正文明确“2027届毕业生”。岗位仍保留杭州/宁波、本科及以上、专业不限等已核事实，阶段为watch、匹配为需咨询；须向单位确认2027届适用后方可激活。"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "研究范围",
-      "title": "12月9日官方公开来源检查",
-      "detail": "实际复核中汇、立信及企业官方校园招聘入口，宁波开发投资集团、永赢金融租赁近期截止岗位，并主动搜索宁波、舟山、杭州等目标地区财务、会计、审计与内控岗位。仅中汇J11535满足批准官方域、2027届、目标地区和明确专业口径后更新；未批准域、转载、脚本空页或缺少2027届依据的线索未激活，也未据此推断无新增、截止或重开。"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "临近截止",
-      "title": "永赢金融租赁总部培训生12月11日截止",
-      "detail": "既有总部培训生招10人、专业不限，截止2026年12月11日；官方页面未提供更精确时点，保留原日期，不自行补造时间。此次仅观察期限，不刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "临近截止",
-      "title": "宁波开发投资集团经济类管培生明日16:00截止",
-      "detail": "既有管理培训生岗位六招4人，官方期限为2026年12月10日16:00。经济类专业范围已知，但会计专硕125300及本科专业口径仍需向单位确认；此次仅观察期限，不刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "岗位激活",
-      "title": "中汇2027秋招审计岗J11535完成官方资格核验",
-      "detail": "既有中汇审计导航条目已按原ID更新为具体岗位。官方职位列表明确2027秋招、杭州/宁波、本科及以上、专业不限，未列工作经验要求；岗位发布于2026年8月11日，本次为补充核验，不写成今日新发布。官方未列截止日期。"
-    },
-    {
-      "date": "2026-12-08",
-      "type": "云端检查",
-      "title": "云端每日检查：38项来源可读，66项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
     }
   ],
   "rejectedInbox": [
@@ -1018,7 +973,7 @@
       "employer": "永赢金融租赁有限公司",
       "role": "总部培训生（10人）",
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
+      "stage": "watch",
       "checkedAt": "2026-11-09"
     },
     {
