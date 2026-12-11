@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "research-2026-12-11-maxwealth-qualification-n2",
+  "date": "2026-12-11",
+  "jobs": [],
+  "patches": [
+    {
+      "id": "live-maxwealthfl-hq-trainee-2027",
+      "stage": "active",
+      "match": "专业不限",
+      "priority": 100,
+      "status": "官方完整详情今日可读｜2027届初次就业｜硕士及以上｜专业不限｜12月11日截止",
+      "checkedAt": "2026-12-11",
+      "statusCheckedAt": "2026-12-11",
+      "deadlineCheckedAt": "2026-12-11",
+      "requirements": "2027届应届毕业生且为初次就业；硕士及以上学历，专业不限。经公司培养后，定岗从事现代产业、绿色交通等岗位。",
+      "note": "12月11日官方完整岗位详情实读确认：宁波、10人、2027届初次就业、硕士及以上、专业不限，截止日期2026-12-11。页面未给出具体时点；既有官方接口曾出现00:00与23:59:59冲突，仍建议立即提交。",
+      "action": "如尚未投递，立即通过官方系统提交；不要等待晚间，保存提交回执。",
+      "eligibility": {
+        "graduationYear": 2027,
+        "majorScope": "unrestricted",
+        "experienceRequired": false
+      },
+      "evidence": {
+        "kind": "official",
+        "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+        "observedAt": "2026-12-11",
+        "excerpt": "永赢金租总部培训生。所属机构：永赢金租；工作地点：宁波市；截止时间：2026-12-11；所属部门：人力资源部-公司培训生；学历要求：硕士研究生；招聘人数：10。岗位职责：经公司培养后，定岗从事现代产业、绿色交通等岗位。招聘要求：2027届应届毕业生（初次就业），硕士及以上学历；专业不限。",
+        "scope": "qualification"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "宁波银行2027校园招聘—永赢金租总部培训生",
+      "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+      "group": "银行与金融"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "type": "资格复核",
+      "title": "永赢金融租赁总部培训生完成当日完整资格复核",
+      "detail": "官方完整岗位详情今日实读确认：宁波、10人、2027届应届毕业生且初次就业、硕士及以上、专业不限，截止日期2026年12月11日。岗位恢复为active并标记专业不限；页面未给出具体截止时点，既有接口时点冲突仍保留，建议立即提交。"
+    }
+  ],
+  "summary": "补充实读永赢金租总部培训生官方完整详情，确认2027届初次就业、硕士及以上、专业不限，按资格证据恢复active；今日截止且具体时点不明，建议立即提交。"
+}
