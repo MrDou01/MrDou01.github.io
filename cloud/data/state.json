@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "91ef4e8f962dd74be49e508fc229f4326a44983660db7b7cf9b01c335045ff93",
+      "sha256": "9621094acb091dcf9be7f16d8985556d93d89e216a0f38654ad00bcb345a53fc",
       "lastFetchedAt": "2026-12-11",
       "name": "致同2027校园招聘"
     },
@@ -143,7 +143,7 @@
     },
     "https://job.10086.cn/": {
       "sha256": "a4224fc037e9e09d8d651caf73e0e52c4029eeaaf1ee8d3c19972822e5628fb8",
-      "lastFetchedAt": "2026-12-10",
+      "lastFetchedAt": "2026-12-11",
       "name": "中国移动通信集团浙江有限公司 宁波／余姚财务管理岗位监控"
     },
     "https://www.sxccb.com/cn/RCZP/rczp/rczpZ/38771.html": {
@@ -812,6 +812,12 @@
       "sha256": "e35f3d5b04f1b42a1a84144f62425fc6c2cd1c666dd561e2decad13931dcead5",
       "date": "2026-12-11",
       "acceptedAt": "2026-12-11T00:33:03.582Z"
+    },
+    "research-2026-12-11-maxwealth-qualification-n2": {
+      "file": "research-2026-12-11-maxwealth-qualification-n2.json",
+      "sha256": "07ae212630cdd4f4a8feb50f289cec29ee4ccb9a0f1780abeb136a5323f00344",
+      "date": "2026-12-11",
+      "acceptedAt": "2026-12-11T00:36:02.362Z"
     }
   },
   "rejected": {
