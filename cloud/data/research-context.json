@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "purpose": "供云端研究任务核验官方招聘。页面可读/哈希变化并不表示资格已复核。收件规则见 cloud/README.md。",
   "profile": {
     "graduation": "2027届",
@@ -9,20 +9,20 @@
     "region": "宁波全域、舟山、绍兴、杭州、台州、嘉兴",
     "screen": "暂按女性、应届、无基层定向身份；不推定专业包含125300"
   },
-  "dataUpdatedAt": "2026-12-11",
+  "dataUpdatedAt": "2026-12-12",
   "lastResearchAt": "2026-12-11",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-11T15:28:00.415Z",
-    "completedAt": "2026-12-11T15:29:36.295Z",
-    "lastSuccessfulAt": "2026-12-11T15:29:36.295Z",
-    "fetchedSources": 38,
-    "failedSources": 67,
-    "changedSources": 3,
+    "checkedAt": "2026-12-12T00:36:27.814Z",
+    "completedAt": "2026-12-12T00:38:01.724Z",
+    "lastSuccessfulAt": "2026-12-12T00:38:01.724Z",
+    "fetchedSources": 39,
+    "failedSources": 65,
+    "changedSources": 1,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-11",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
-    "rejectedInbox": 2
+    "rejectedInbox": 3
   },
   "sources": [
     {
@@ -552,19 +552,15 @@
       "status": "待核验：仅发现官方链接，未确认2027届/专业/期限"
     }
   ],
-  "upcomingDeadlines": [
-    {
-      "id": "live-maxwealthfl-hq-trainee-2027",
-      "employer": "永赢金融租赁有限公司",
-      "role": "总部培训生（10人）",
-      "deadline": "2026-12-11",
-      "deadlineTime": "",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "checkedAt": "2026-12-11",
-      "match": "专业不限"
-    }
-  ],
+  "upcomingDeadlines": [],
   "recentUpdates": [
+    {
+      "date": "2026-12-12",
+      "type": "云端检查",
+      "title": "云端每日检查：39项来源可读，65项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，1条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
     {
       "date": "2026-12-11",
       "type": "云端检查",
@@ -632,13 +628,6 @@
       "type": "临近截止",
       "title": "宁波开发投资集团经济类管培生今日16:00截止",
       "detail": "官方公告今日实读确认：岗位六招4人，报名于2026年12月10日16:00结束，逾期不再受理。研究生专业列会计、财务管理等，同时限定本科专业；会计专硕125300未被直接列出，须在截止前向单位确认。此次为期限与状态观察，不刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "云端检查",
-      "title": "云端每日检查：37项来源可读，68项待重试",
-      "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
-      "cloudOperational": true
     }
   ],
   "rejectedInbox": [
@@ -653,6 +642,12 @@
       "sha256": "0520fb82caf44c78da60de070400c2a2970fd2ebbfc912cc11517d501e7423a7",
       "date": "2026-12-02",
       "error": "Job source is not an approved official origin"
+    },
+    {
+      "file": "research-2026-12-12-nbcb-deadline-conflict-n1.json",
+      "sha256": "dca7cf72dc64a268e36e3c338453da171f2d9672d78de4f210e63d63d381cbc9",
+      "date": "2026-12-12",
+      "error": "Reopening requires an explicit official reopening notice"
     }
   ],
   "jobIndex": [
@@ -967,14 +962,6 @@
       "source": "https://campus.wzgroup.cn/#/job/8ed12f17-e75d-4421-9df2-68926644a42f",
       "stage": "watch",
       "checkedAt": "2026-11-02"
-    },
-    {
-      "id": "live-maxwealthfl-hq-trainee-2027",
-      "employer": "永赢金融租赁有限公司",
-      "role": "总部培训生（10人）",
-      "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
-      "stage": "active",
-      "checkedAt": "2026-12-11"
     },
     {
       "id": "watch-sinotrans-ningbo-taiping-settlement-2027",

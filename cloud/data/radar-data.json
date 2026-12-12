@@ -6,7 +6,7 @@
     "degree": "会计专业硕士",
     "code": "125300",
     "target": "宁波全域及周边地区",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "cadence": "每日更新"
   },
   "jobs": [
@@ -7069,11 +7069,11 @@
       "region": "宁波市区",
       "location": "浙江省宁波市",
       "direction": "金融就业",
-      "stage": "active",
+      "stage": "expired",
       "deadline": "2026-12-11",
       "deadlineTime": "",
       "deadlineDisplay": "12月11日；建议12月10日或更早完成",
-      "status": "官方完整详情今日可读｜2027届初次就业｜硕士及以上｜专业不限｜12月11日截止",
+      "status": "已过已核实报名截止时间；未取得官方延期依据",
       "officialDeadlineRaw": "列表：2026-12-11 00:00:00；详情：2026-12-11 23:59:59",
       "deadlineInterpretation": "11月7日列表00:00与详情23:59:59仍冲突，保留日期并建议提前一天完成；未登录或提交申请。",
       "source": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
@@ -7092,14 +7092,14 @@
       "match": "专业不限",
       "requirements": "2027届应届毕业生且为初次就业；硕士及以上学历，专业不限。经公司培养后，定岗从事现代产业、绿色交通等岗位。",
       "note": "12月11日官方完整岗位详情实读确认：宁波、10人、2027届初次就业、硕士及以上、专业不限，截止日期2026-12-11。页面未给出具体时点；既有官方接口曾出现00:00与23:59:59冲突，仍建议立即提交。",
-      "action": "如尚未投递，立即通过官方系统提交；不要等待晚间，保存提交回执。",
-      "priority": 100,
+      "action": "不再按当前可投岗位推荐；已报名者关注后续考试、缴费或面试通知。",
+      "priority": 20,
       "verificationSource": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
       "evidenceFile": "work/daily/2026-11-09/finance-evidence/ningbo-official.json",
       "deadlineCheckedAt": "2026-12-11",
       "verificationScope": "永赢金租总部培训生。所属机构：永赢金租；工作地点：宁波市；截止时间：2026-12-11；所属部门：人力资源部-公司培训生；学历要求：硕士研究生；招聘人数：10。岗位职责：经公司培养后，定岗从事现代产业、绿色交通等岗位。招聘要求：2027届应届毕业生（初次就业），硕士及以上学历；专业不限。",
       "statusCheckedAt": "2026-12-11",
-      "statusUpdatedAt": "2026-12-11"
+      "statusUpdatedAt": "2026-12-12"
     },
     {
       "id": "watch-unicom-hangzhou-accounting-40896690605",
@@ -30080,6 +30080,13 @@
   ],
   "updates": [
     {
+      "date": "2026-12-12",
+      "type": "云端检查",
+      "title": "云端每日检查：39项来源可读，65项待重试",
+      "detail": "已保留全部历史岗位与人工状态；0条新增候选，1条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
+      "cloudOperational": true
+    },
+    {
       "date": "2026-12-11",
       "type": "云端检查",
       "title": "云端每日检查：38项来源可读，67项待重试",
@@ -35059,15 +35066,15 @@
   ],
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-11T15:28:00.415Z",
-    "completedAt": "2026-12-11T15:29:36.295Z",
-    "lastSuccessfulAt": "2026-12-11T15:29:36.295Z",
-    "fetchedSources": 38,
-    "failedSources": 67,
-    "changedSources": 3,
+    "checkedAt": "2026-12-12T00:36:27.814Z",
+    "completedAt": "2026-12-12T00:38:01.724Z",
+    "lastSuccessfulAt": "2026-12-12T00:38:01.724Z",
+    "fetchedSources": 39,
+    "failedSources": 65,
+    "changedSources": 1,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-11",
     "scope": "官方公开页面/接口检查及新线索发现；抓取成功不等同完整资格复核，失败来源保留旧数据",
-    "rejectedInbox": 2
+    "rejectedInbox": 3
   }
 }
