@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "research-2026-12-12-nbcb-deadline-conflict-n1",
+  "date": "2026-12-12",
+  "jobs": [],
+  "patches": [
+    {
+      "id": "live-nbcb-hq-trainee-2027",
+      "stage": "watch",
+      "status": "官方校园列表再次显示岗位及未来截止日｜未见明确延期或恢复公告｜需确认后再投",
+      "deadline": "2027-01-10",
+      "deadlineDisplay": "官方列表当前显示2027-01-10；恢复有效性需招聘方确认",
+      "officialDeadlineRaw": "2026-12-12官方校园列表：截止时间2027-01-10；历史已核期限为2026-11-30",
+      "deadlineInterpretation": "当前官方列表出现未来日期，但未见明确延期/恢复正文；不直接恢复为active，先列为watch并联系招聘方确认。",
+      "priority": 92,
+      "action": "尽快通过宁波银行招聘公众号或招聘方确认是否正式恢复、是否需重新投递；获得明确答复后再按可投岗位处理。",
+      "deadlineCheckedAt": "2026-12-12",
+      "statusCheckedAt": "2026-12-12",
+      "evidence": {
+        "kind": "official",
+        "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+        "observedAt": "2026-12-12",
+        "excerpt": "页面标注“2027届毕业生”；招聘岗位列表当前显示“总行培训生”“总行”“培训生-培训生”“50人”“截止时间：2027-01-10”。",
+        "scope": "deadline",
+        "change": "deadline-extended"
+      }
+    },
+    {
+      "id": "live-nbcb-ningbo-trainee-2027",
+      "stage": "watch",
+      "status": "官方校园列表再次显示岗位及未来截止日｜未见明确延期或恢复公告｜需确认后再投",
+      "deadline": "2027-01-10",
+      "deadlineDisplay": "官方列表当前显示2027-01-10；恢复有效性需招聘方确认",
+      "officialDeadlineRaw": "2026-12-12官方校园列表：截止时间2027-01-10；历史已核期限为2026-11-30",
+      "deadlineInterpretation": "当前官方列表出现未来日期，但未见明确延期/恢复正文；不直接恢复为active，先列为watch并联系招聘方确认。",
+      "priority": 92,
+      "action": "尽快通过宁波银行招聘公众号或招聘方确认是否正式恢复、是否需重新投递；获得明确答复后再按可投岗位处理。",
+      "deadlineCheckedAt": "2026-12-12",
+      "statusCheckedAt": "2026-12-12",
+      "evidence": {
+        "kind": "official",
+        "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+        "observedAt": "2026-12-12",
+        "excerpt": "页面标注“2027届毕业生”；招聘岗位列表当前显示“宁波地区培训生”“总行”“人力资源部-宁波地区人力资源部”“50人”“截止时间：2027-01-10”。",
+        "scope": "deadline",
+        "change": "deadline-extended"
+      }
+    },
+    {
+      "id": "live-nbcb-ningbo-ops-2027",
+      "stage": "watch",
+      "status": "官方校园列表再次显示岗位及未来截止日｜未见明确延期或恢复公告｜需确认后再投",
+      "deadline": "2027-01-10",
+      "deadlineDisplay": "官方列表当前显示2027-01-10；恢复有效性需招聘方确认",
+      "officialDeadlineRaw": "2026-12-12官方校园列表：截止时间2027-01-10；历史已核期限为2026-11-30",
+      "deadlineInterpretation": "当前官方列表出现未来日期，但未见明确延期/恢复正文；不直接恢复为active，先列为watch并联系招聘方确认。",
+      "priority": 92,
+      "action": "尽快通过宁波银行招聘公众号或招聘方确认是否正式恢复、是否需重新投递；获得明确答复后再按可投岗位处理。",
+      "deadlineCheckedAt": "2026-12-12",
+      "statusCheckedAt": "2026-12-12",
+      "evidence": {
+        "kind": "official",
+        "url": "https://zhaopin.nbcb.com.cn/#/campus-recruitment",
+        "observedAt": "2026-12-12",
+        "excerpt": "页面标注“2027届毕业生”；招聘岗位列表当前显示“宁波地区运营培训生”“总行”“运营部-宁波地区运营部”“90人”“截止时间：2027-01-10”。",
+        "scope": "deadline",
+        "change": "deadline-extended"
+      }
+    }
+  ],
+  "sources": [],
+  "updates": [
+    {
+      "date": "2026-12-12",
+      "type": "deadline",
+      "title": "宁波银行三项已截止岗位出现未来期限，暂不直接恢复",
+      "detail": "今日实读宁波银行官方校园招聘岗位列表：页面显示2027届毕业生，共76条；总行培训生、宁波地区培训生、宁波地区运营培训生均显示截止2027-01-10。因未找到明确延期/恢复公告，三岗仅转为需确认，不更新完整资格checkedAt。"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "research",
+      "title": "公开官方来源增量检查",
+      "detail": "检索宁波及杭州、舟山、绍兴、台州、嘉兴政府与重点国企公开招聘；实读宁波舟山港2027招聘原公告，财务金融仍仅列财务管理、会计学、审计学、金融学、投资学等相关专业，125300继续需咨询；本批未据转载或抓取失败激活新岗。"
+    }
+  ],
+  "summary": "2026-12-12云端实读宁波银行官方2027校园岗位列表并主动检索目标地区政府、银行、港口与国企公开招聘。发现3个历史已截止岗位当前显示2027-01-10，但无明确延期/恢复公告，按规则保守转为watch待确认；未刷新完整资格核验日期。永赢金租总部培训生已过2026-12-11已知期限，由刷新程序按既有精确期限自动过期，不以列表检索结果推断下线。"
+}
