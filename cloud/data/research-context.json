@@ -13,11 +13,11 @@
   "lastResearchAt": "2026-12-14",
   "cloudStatus": {
     "mode": "cloud",
-    "checkedAt": "2026-12-14T00:32:34.635Z",
-    "completedAt": "2026-12-14T00:34:04.122Z",
-    "lastSuccessfulAt": "2026-12-14T00:34:04.122Z",
-    "fetchedSources": 36,
-    "failedSources": 68,
+    "checkedAt": "2026-12-14T00:40:52.039Z",
+    "completedAt": "2026-12-14T00:42:18.730Z",
+    "lastSuccessfulAt": "2026-12-14T00:42:18.730Z",
+    "fetchedSources": 38,
+    "failedSources": 66,
     "changedSources": 1,
     "pendingLeads": 22,
     "lastResearchAt": "2026-12-14",
@@ -557,9 +557,15 @@
     {
       "date": "2026-12-14",
       "type": "云端检查",
-      "title": "云端每日检查：36项来源可读，68项待重试",
+      "title": "云端每日检查：38项来源可读，66项待重试",
       "detail": "已保留全部历史岗位与人工状态；0条新增候选，0条按已知截止转为已截止。官网新链接及内容变化保留待核验，未将访问成功写作岗位资格通过。访问失败来源不作无新增或下线判断。",
       "cloudOperational": true
+    },
+    {
+      "date": "2026-12-14",
+      "type": "官方复核更正",
+      "title": "三花面试站点与英语条件纠偏，港口分配地点待确认",
+      "detail": "三花3个财务岗的杭州站/共享杭州站为校招面试站点，移出已确认杭州工作地；财务助理按原文保留六级要求，不能把该要求整体降为优先。宁波舟山港2027财务金融岗位明确届别，但具体省内工作城市仍待确认；继续标记125300需咨询。国投吉能舟山岗位官方显示报名结束，清理当前备用来源中的未获批准高校转载，历史证据和拒收记录保留。"
     },
     {
       "date": "2026-12-14",
@@ -622,12 +628,6 @@
       "type": "deadline",
       "title": "永赢金租总部培训生按既有期限转为已截止",
       "detail": "该岗既有官方核验期限为2026-12-11；今日刷新程序仅按已知期限自动转为expired，未据当前列表检索失败推断岗位下线，也未刷新完整资格checkedAt。"
-    },
-    {
-      "date": "2026-12-12",
-      "type": "research",
-      "title": "宁波银行三项历史岗位出现未来期限但不恢复",
-      "detail": "今日实读宁波银行官方校园招聘岗位列表，页面标注2027届毕业生、共76条；历史已截止的总行培训生、宁波地区培训生、宁波地区运营培训生当前均显示截止2027-01-10。因未找到明确延期/恢复公告，按规则保留三岗expired，不修改期限、状态或完整资格checkedAt；建议向招聘方确认是否正式恢复及是否需要重新投递。"
     }
   ],
   "rejectedInbox": [
@@ -1254,7 +1254,7 @@
       "role": "27届－财务助理",
       "source": "https://app.mokahr.com/campus-recruitment/zjshc/56209#/job/092f984e-aeae-471a-b854-8d232304af38",
       "stage": "watch",
-      "checkedAt": "2026-11-23"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "watch-yunjian-hz-finance-2027",
@@ -1270,7 +1270,7 @@
       "role": "财务金融（2027年招聘，若干人）",
       "source": "https://www.nbport.com.cn/gfww/c/2026-12-03/1054679.html",
       "stage": "watch",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "watch-jintian-finance-funds-2027",

@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "16a1d021b60b6fbfce57617d6f5062df11b5e0be4eac054a7f12fc14b23b80d3",
+      "sha256": "61413c5e90b85afdbeaec78e4375b87bc99c20c2a2036b462a4ce36a9dd91599",
       "lastFetchedAt": "2026-12-14",
       "name": "致同2027校园招聘"
     },
@@ -28,7 +28,7 @@
     },
     "https://www.chinatax.gov.cn/": {
       "sha256": "ea8e5297b0a1f9492240782bdb44628763ff9ee1c185e11d83e8850e91f03560",
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "name": "国家税务总局"
     },
     "https://recruit.zibchina.com/campus.html": {
@@ -88,7 +88,7 @@
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2109533088640974850": {
       "sha256": "de6e95cfc457c106cb7a5f97c004750fb65b93e5e0659abe7adf769dba1f77b1",
-      "lastFetchedAt": "2026-12-13",
+      "lastFetchedAt": "2026-12-14",
       "name": "浙江康恩贝制药股份有限公司 财务管培生"
     },
     "https://recruit.zibchina.com/server/recruitpositionapply/getInfo/2105206121233448960": {
@@ -310,6 +310,11 @@
       "sha256": "f6eafca119cd2bb3edb92bb4032c8682e924a3fb3d5a6e469f22b702c89e7710",
       "lastFetchedAt": "2026-12-14",
       "name": "中国外运浙江有限公司（宁波太平岗位） 财务部会计（2027届秋招，J32492）"
+    },
+    "http://www.nbport.com.cn/gfww/c/2026-12-03/1054679.html": {
+      "sha256": "97e82ad20b1d6d733f44ac0f42e68abcf1dcd356ba33c5e0e0663b6c5dc8a33d",
+      "lastFetchedAt": "2026-12-14",
+      "name": "宁波舟山港股份有限公司 财务金融（2027年招聘，若干人）"
     }
   },
   "leads": {
@@ -836,6 +841,12 @@
       "sha256": "28e0d25f34ef8b83edf2c99c125b2478ac864283bd02356425a549465eab4aa6",
       "date": "2026-12-14",
       "acceptedAt": "2026-12-14T00:32:34.635Z"
+    },
+    "research-2026-12-14-enterprise-corrections-001": {
+      "file": "research-2026-12-14-enterprise-corrections-001.json",
+      "sha256": "aab8a0a210cc89a1b4efce8081d346d4f4c27427ef2af06df661ed02cc0ec166",
+      "date": "2026-12-14",
+      "acceptedAt": "2026-12-14T00:40:52.039Z"
     }
   },
   "rejected": {
