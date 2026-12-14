@@ -17,7 +17,7 @@
       "name": "中国银行2027全球校园招聘公告"
     },
     "https://www.grantthornton.cn/campus-recruitment/": {
-      "sha256": "61413c5e90b85afdbeaec78e4375b87bc99c20c2a2036b462a4ce36a9dd91599",
+      "sha256": "c6676e7bc9eb53741e091414d09d627d109475a7c354f61b21b93706c88fed50",
       "lastFetchedAt": "2026-12-14",
       "name": "致同2027校园招聘"
     },
@@ -315,6 +315,11 @@
       "sha256": "97e82ad20b1d6d733f44ac0f42e68abcf1dcd356ba33c5e0e0663b6c5dc8a33d",
       "lastFetchedAt": "2026-12-14",
       "name": "宁波舟山港股份有限公司 财务金融（2027年招聘，若干人）"
+    },
+    "https://zhcpa.zhiye.com/api/JobAd/GetJobAdInfo?jobAdId=add65c0b-d3a9-4d47-8e92-a25cc8fbdcbc&category=2&displayFields=%5B%22JobAdName%22%2C%22Org%22%2C%22Category%22%2C%22LocId%22%2C%22HeadCount%22%2C%22PostDate%22%2C%22EndTime%22%2C%22Degree%22%2C%22Duty%22%2C%22Require%22%2C%22DetailAddress%22%5D": {
+      "sha256": "8b840dea06a4b1974f8b10022c04541cdf9d73aeff45fb838ee0363ced3ee0ea",
+      "lastFetchedAt": "2026-12-14",
+      "name": "中汇会计师事务所（特殊普通合伙） 2027秋招-审计岗（J11535）"
     }
   },
   "leads": {
@@ -847,6 +852,18 @@
       "sha256": "aab8a0a210cc89a1b4efce8081d346d4f4c27427ef2af06df661ed02cc0ec166",
       "date": "2026-12-14",
       "acceptedAt": "2026-12-14T00:40:52.039Z"
+    },
+    "government-2026-12-14-overview": {
+      "file": "government-2026-12-14-overview.json",
+      "sha256": "1c0595f6bda2fc41e40cbdd6d0cad20325aba0d26ccf5a56314d8518b5fe8e07",
+      "date": "2026-12-14",
+      "acceptedAt": "2026-12-14T00:42:44.085Z"
+    },
+    "research-2026-12-14-finance-weekly-status-f1": {
+      "file": "research-2026-12-14-finance-weekly-status-f1.json",
+      "sha256": "3335530bad147b5b978de82a8aa937f57cc1cce9255491f13d2e21c4f8c11f57",
+      "date": "2026-12-14",
+      "acceptedAt": "2026-12-14T00:42:44.085Z"
     }
   },
   "rejected": {
