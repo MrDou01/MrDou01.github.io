@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "government-2026-12-14-overview",
+  "date": "2026-12-14",
+  "jobs": [],
+  "patches": [],
+  "sources": [
+    {
+      "name": "2027国考招考公告（官方）",
+      "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d1a129c3d401a132b7f658007d",
+      "group": "公务员"
+    },
+    {
+      "name": "2027国考公共科目笔试举行消息（11月29日）",
+      "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d0a19a42e801a226c4f76c0010",
+      "group": "公务员"
+    },
+    {
+      "name": "2027浙江省考公告（官方）",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=2&tzid=18600&oldornew=new&dsdm=133",
+      "group": "公务员"
+    },
+    {
+      "name": "2027浙江省考取消未达比例职位公告",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=1&tzid=18650&oldornew=new&dsdm=133",
+      "group": "公务员"
+    },
+    {
+      "name": "2027浙江省考最终缴费人数公告",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=1&tzid=18652&oldornew=new&dsdm=133",
+      "group": "公务员"
+    },
+    {
+      "name": "2024余姚省考首批资格复审/体测官方公告",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=4&tzid=10551&oldornew=old&dsdm=13302",
+      "group": "历史分数官方来源"
+    },
+    {
+      "name": "2025余姚省考首批资格复审/体测官方公告",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=1&tzid=14327&oldornew=old&dsdm=13302",
+      "group": "历史分数官方来源"
+    },
+    {
+      "name": "2026余姚省考首批资格复审/体测官方公告",
+      "url": "http://gwy.zjks.gov.cn/zjgwy/website/queryDetail.htm?mkxh=1&tzid=16828&oldornew=new&dsdm=13302",
+      "group": "历史分数官方来源"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "type": "官方核验",
+      "title": "省考取消岗位及最终缴费表已对照163条候选",
+      "detail": "11月23日发布的取消公告涉及19个职位20个计划，与现存163条2027浙江省考候选逐一按职位代码对照，取消命中0条。11月26日公布的最终缴费表覆盖全部163条；余姚市财政局13302007007000012为招录1人、缴费73人，缴费人数不是实际参考人数或录取概率。报名缴费与12月6日笔试日程均已过，后续关注官方成绩、资格复审通知；本次未取得确切查分日期，不刷新163条完整资格核验日期。"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "官方核验",
+      "title": "国考笔试已举行，原公告安排2027年1月查分",
+      "detail": "国家公务员局11月29日笔试举行消息已复读，原招考公告明确2027年1月查询笔试成绩和合格分数线，具体时间另行通知。本轮报名、确认缴费及准考证打印期限均已结束；已报名者应关注成绩、资格复审及面试等后续公告，不再按11月打印日程准备。仅更新总览提醒，不重开报名，也不刷新逐岗专业或完整资格核验日期。"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "周度复核",
+      "title": "228条历史分数重算无差异，209条省考原件保持一致",
+      "detail": "今日重新下载2024、2025、2026年余姚省考三份官方原附件，SHA与11月16日一致；209条省考最低分及19条税务镜像最低分逐条重算，共228条无差异。省考口径是首批资格复审/体测名单最低笔试总分，不含递补且非最终进面线。税务三年原网页均HTTP412，19条继续保留镜像级别，未升级为官方。"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "待核提醒",
+      "title": "已报名选调者留意12月19日面试安排（沿用高校转载，待单位确认）",
+      "detail": "今日复读既有电子科大转载：原安排12月9日起查询笔试成绩、12月19日08:30面试，面试前资格复审等由选调单位另行通知。该信息是旧公告安排的临近提醒，并非本日取得招录机关新通知；仅核实官方登录入口可达，未登录核验个人结果。已报名者应登录本人系统并联系报考单位确认实际资格复审和面试；矿大会计125300可报资格仍未确认。转载来源：https://jiuye.uestc.edu.cn/career/news/recruitment/g0nu17ygtji9"
+    }
+  ],
+  "summary": "官方状态与既有证据复核；不新增岗位，不修改分数、完整资格核验日期或人工字段。"
+}
